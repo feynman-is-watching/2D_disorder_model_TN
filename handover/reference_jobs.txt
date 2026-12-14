@@ -1,0 +1,14 @@
+# reference runs (already computed on another machine; re-run them and compare)
+# L BELL ETA R TMAX DENSE
+4 Phi+ 1 0 10 1
+4 Phi+ 2 0 10 1
+4 Phi+ 4 0 10 1
+4 Phi+ 8 0 10 1
+4 Phi+ 16 0 10 1
+4 none 1 0 10 1
+4 none 2 0 10 1
+4 none 4 0 10 1
+4 none 8 0 10 1
+4 none 16 0 10 1
+6 Phi+ 4 0 4 0
+16 Phi+ 4 0 4 0
