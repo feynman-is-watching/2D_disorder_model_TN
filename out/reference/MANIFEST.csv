@@ -1,0 +1,13 @@
+job,file,status,md5,wall_min,peak_gib,undefined_N,undefined_R,undefined_E,bp_unconverged,earlier_attempts
+L4_Phi+_eta1_r0,L4_hx0.5_J1_Phi+_D8/eta1_r0000.npz,ok,283738f88b95a1a4da20f098944e39e9,9.61,1.12,0,0,0,0,0
+L4_Phi+_eta2_r0,L4_hx0.5_J1_Phi+_D8/eta2_r0000.npz,ok,19f9267d57786900503a4e4098b04e33,9.61,1.12,0,0,0,0,0
+L4_Phi+_eta4_r0,L4_hx0.5_J1_Phi+_D8/eta4_r0000.npz,ok,af9243619763446a0a28284b01894eac,9.53,1.11,0,0,0,0,0
+L4_Phi+_eta8_r0,L4_hx0.5_J1_Phi+_D8/eta8_r0000.npz,ok,cf4ba227980025747639f3f60b286e4c,9.88,1.97,0,0,0,0,0
+L4_Phi+_eta16_r0,L4_hx0.5_J1_Phi+_D8/eta16_r0000.npz,ok,6cb0cd431956abb51d1bac30a52945f8,9.59,1.98,0,0,0,0,0
+L4_none_eta1_r0,L4_hx0.5_J1_none_D8/eta1_r0000.npz,ok,0afe661958f535089173f62bc61cbab3,9.51,0.93,0,0,0,0,0
+L4_none_eta2_r0,L4_hx0.5_J1_none_D8/eta2_r0000.npz,ok,2d99c834401d875d872e204c0412ed33,9.35,0.93,0,0,0,0,0
+L4_none_eta4_r0,L4_hx0.5_J1_none_D8/eta4_r0000.npz,ok,7dc79e90d9c9c6371b262b5adffd7ab0,9.42,0.93,0,0,0,0,0
+L4_none_eta8_r0,L4_hx0.5_J1_none_D8/eta8_r0000.npz,ok,530dae7119fd7c43236a51672582826c,9.31,1.05,0,0,0,0,0
+L4_none_eta16_r0,L4_hx0.5_J1_none_D8/eta16_r0000.npz,ok,61334f8894db114e01ffc5ce14cfbda1,9.28,0.95,0,0,0,0,0
+L6_Phi+_eta4_r0,L6_hx0.5_J1_Phi+_D8/eta4_r0000.npz,ok,39822dbd216e61795e53c2dcd4b6c4ea,8.36,0.29,0,0,0,0,0
+L16_Phi+_eta4_r0,L16_hx0.5_J1_Phi+_D8/eta4_r0000.npz,ok,3425c84850ad9988bf97de14431ebc6b,25.51,0.43,0,0,0,0,0

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>run1 결과 그림</title>
+<meta name="claude:search" content="A results page of four scientific figures from a tensor-network (PEPS) and exact-diagonalization simulation of a Bell pair in a disordered 2D spin lattice. It shows disorder-averaged pair fidelity versus time, the PEPS error against exact results, size dependence across lattice sizes, and run time per job. Plain white report layout with a mint header band.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111);--ink:light-dark(#111,#eee);--mute:light-dark(#555,#aaa);--mint:light-dark(#b8f5d0,#1d3b2a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+header{background:var(--mint);padding:40px 16px 32px}
+header div,main{max-width:1240px;margin:0 auto}
+h1{font:700 clamp(28px,4vw,44px)/1.08 "Space Grotesk",sans-serif;margin:0 0 12px}
+header p{margin:0;max-width:70ch}
+main{padding:24px 16px 64px}
+section{margin:0 0 48px}
+h2{font:700 22px/1.2 "Space Grotesk",sans-serif;margin:0 0 6px}
+section p{margin:0 0 14px;color:var(--mute);max-width:80ch}
+img{width:100%;height:auto;display:block;background:#fff;border-radius:4px}
+</style></head><body>
+<header><div><h1>4×4 PEPS–ED 차이는 강한 무질서에서 ~10<sup>−3</sup>, 약한 무질서에서 최대 0.06; L ≥ 6의 평균 f<sub>φ</sub>는 거의 겹침</h1>
+<p>run1 · Bell 쌍 Φ+ · η = 1, 2, 4, 8, 16 · L=4는 realization 30개(PEPS+ED, Jt ≤ 10), L=5–16은 6개(PEPS, Jt ≤ 4). 쌍 지표 f<sub>φ</sub> = (P<sub>00</sub>+P<sub>11</sub>)/2 + |ρ<sub>00,11</sub>|.</p></div></header>
+<main>
+<section><h2>F1 · 4×4: realization 평균 f<sub>φ</sub>(t), PEPS(실선, ±SE) vs ED(점선)</h2>
+<p>η가 클수록 쌍이 오래 보존되고, N에서는 Jt = nπ/2 부활이 뚜렷합니다. 약한 무질서(η = 1, 2)의 후반부에서 PEPS가 ED보다 약간 높습니다.</p>
+<img src="F1_L4_fphi_peps_vs_ed.png" alt="4x4 PEPS vs ED mean pair fidelity for three protocols"></section>
+<section><h2>F2 · 4×4: PEPS 오차 ⟨|f<sub>φ</sub>(PEPS) − f<sub>φ</sub>(ED)|⟩</h2>
+<p>η = 16은 10<sup>−3</sup> 수준, η = 1–2는 Jt = 10에서 약 2×10<sup>−2</sup>(N, E)–6×10<sup>−2</sup>(R)까지 커집니다.</p>
+<img src="F2_L4_peps_error.png" alt="PEPS error relative to ED, log scale"></section>
+<section><h2>F3 · 크기 의존성 (PEPS, Jt ≤ 4, 모든 L에서 같은 realization r = 10–15)</h2>
+<p>L = 6, 8, 10, 16 곡선이 거의 겹칩니다(초록 L=16 아래에 가려짐). 차이는 주로 L = 4, 5와 그 이상 사이, 강한 무질서의 R·E에서 보입니다. 표본이 6개라 오차가 큽니다.</p>
+<img src="F3_size_dependence.png" alt="Mean pair fidelity versus time for six lattice sizes"></section>
+<section><h2>F4 · 한 건당 실행 시간 (node08, 20건 동시)</h2>
+<p>TMAX 4의 PEPS는 사이트 수에 거의 선형: L=5 7.7분 → L=16 31.7분. 4×4(TMAX 10)는 PEPS 11.4분, ED 평균 7.1분.</p>
+<img src="F4_runtime.png" alt="Run time per job versus number of sites"></section>
+</main></body></html>

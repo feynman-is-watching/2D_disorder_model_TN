@@ -1,0 +1,11 @@
+job,file,status,md5,wall_min,peak_gib,undefined_N,undefined_R,undefined_E,bp_unconverged,earlier_attempts
+L4_Phi+_eta1_r10,L4_hx0.5_J1_Phi+_D8/eta1_r0010.npz,ok,328705eb07a3d2f34bc0b20595a68d87,10.52,1.11,0,0,0,0,0
+L4_Phi+_eta2_r10,L4_hx0.5_J1_Phi+_D8/eta2_r0010.npz,ok,acc32f2c1520511adc6dcb212d6095e2,10.90,1.98,0,0,0,0,0
+L4_Phi+_eta4_r10,L4_hx0.5_J1_Phi+_D8/eta4_r0010.npz,ok,11f017c51899d3df7530245ae76721ae,10.61,0.52,0,0,0,0,0
+L4_Phi+_eta8_r10,L4_hx0.5_J1_Phi+_D8/eta8_r0010.npz,ok,dc9f812025461ea582b0909c9dabe782,10.58,0.52,0,0,0,0,0
+L4_Phi+_eta16_r10,L4_hx0.5_J1_Phi+_D8/eta16_r0010.npz,ok,08cfe1a9ada0aa03bb329a323919bcb6,10.64,0.50,0,0,0,0,0
+L4_Phi+_eta1_r11,L4_hx0.5_J1_Phi+_D8/eta1_r0011.npz,ok,f5767a43b0c71d3920ce796705664bc5,10.52,1.12,0,0,0,0,0
+L4_Phi+_eta2_r11,L4_hx0.5_J1_Phi+_D8/eta2_r0011.npz,ok,5e35b17641545218a2e6225bbe548aa5,10.76,1.98,0,0,0,0,0
+L4_Phi+_eta4_r11,L4_hx0.5_J1_Phi+_D8/eta4_r0011.npz,ok,3e85529b65b8dd3541096a2e86e90cab,10.66,1.97,0,0,0,0,0
+L4_Phi+_eta8_r11,L4_hx0.5_J1_Phi+_D8/eta8_r0011.npz,ok,3e35d4bb29c1de3c687a44768012bdb1,10.80,1.97,0,0,0,0,0
+L4_Phi+_eta16_r11,L4_hx0.5_J1_Phi+_D8/eta16_r0011.npz,ok,24b666cc8ae48b96b5f5c7753b50fc3a,10.63,0.50,0,0,0,0,0

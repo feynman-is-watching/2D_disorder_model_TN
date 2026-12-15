@@ -1,0 +1,37 @@
+........................................................................ [ 49%]
+....................................................ss.................. [ 98%]
+..                                                                       [100%]
+=============================== warnings summary ===============================
+tests/test_abs_field.py::test_eta_mode_option_of_the_run_scripts
+  /home/rpfhfxm3256/miniforge3/envs/tn-ent/lib/python3.12/site-packages/cotengra/hyperoptimizers/hyper.py:36: UserWarning: Couldn't import `kahypar` - skipping from default hyper optimizer and using basic `labels` method instead. `kahypar` is highly recommended for the best quality contraction paths.
+    warnings.warn(
+
+tests/test_hz_field.py::test_hz_option_of_the_run_scripts
+tests/test_hz_field.py::test_hz_option_of_the_run_scripts
+tests/test_peps.py::test_rdm_contraction_methods_4x4
+tests/test_peps_pulse.py::test_without_drive_on_the_4x4_lattice_reversal_and_echo_return_the_bell_state
+tests/test_peps_pulse.py::test_read_pair_matches_the_dense_state_without_drive
+tests/test_sign_field.py::test_hs_option_of_the_run_scripts
+tests/test_sign_field.py::test_hs_option_of_the_run_scripts
+  /home/rpfhfxm3256/miniforge3/envs/tn-ent/lib/python3.12/site-packages/quimb/tensor/belief_propagation/bp_common.py:829: ComplexWarning: Casting complex values to real discards the imaginary part
+    wl * math.exp(len(gloop) * f) for gloop, wl in weights.items()
+
+tests/test_hz_field.py::test_hz_option_of_the_run_scripts
+tests/test_hz_field.py::test_hz_option_of_the_run_scripts
+tests/test_peps.py::test_rdm_contraction_methods_4x4
+tests/test_peps_pulse.py::test_without_drive_on_the_4x4_lattice_reversal_and_echo_return_the_bell_state
+tests/test_peps_pulse.py::test_read_pair_matches_the_dense_state_without_drive
+tests/test_sign_field.py::test_hs_option_of_the_run_scripts
+tests/test_sign_field.py::test_hs_option_of_the_run_scripts
+  /home/rpfhfxm3256/miniforge3/envs/tn-ent/lib/python3.12/site-packages/quimb/tensor/belief_propagation/bp_common.py:838: ComplexWarning: Casting complex values to real discards the imaginary part
+    return {gloop: math.exp(len(gloop) * f) for gloop in weights}
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+SKIPPED [1] tests/test_pulse_xp.py:78: data/exact_pulse is not on this machine
+SKIPPED [1] tests/test_pulse_xp.py:95: could not import 'cupy': No module named 'cupy'
+144 passed, 2 skipped, 15 warnings in 405.16s (0:06:45)
+
+real	6m46.543s
+user	7m20.783s
+sys	0m14.649s

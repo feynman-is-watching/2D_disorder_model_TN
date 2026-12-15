@@ -1,0 +1,52 @@
+== PEPS batch check
+jobs 10: ok 10, missing 0, with a failed check 0
+logs of earlier attempts kept in logs/runs: 0
+undefined read-outs (stored as NaN; expected now and then, do not re-run for them): 0 in 0 runs;  runs with unconverged BP: 0
+run time and peak memory per kind of run (median; minutes, GiB):
+  L4_Phi+      n =   10     10.6 min   1.12 GiB (largest 1.98)
+wrote out/timing_L4/peps/MANIFEST.csv
+ALL JOBS PRESENT AND CHECKED
+
+== ED runs
+2026-12-14T12:54:44Z ED eta1 r10 rc=0
+2026-12-14T12:54:46Z ED eta2 r10 rc=0
+2026-12-14T12:54:54Z ED eta2 r11 rc=0
+2026-12-14T12:55:05Z ED eta1 r11 rc=0
+2026-12-14T12:55:43Z ED eta4 r11 rc=0
+2026-12-14T12:55:47Z ED eta4 r10 rc=0
+2026-12-14T12:56:45Z ED eta8 r11 rc=0
+2026-12-14T12:56:58Z ED eta8 r10 rc=0
+2026-12-14T12:59:09Z ED eta16 r10 rc=0
+2026-12-14T12:59:10Z ED eta16 r11 rc=0
+eta16_r10.log  9:53.80  0.21 GiB
+eta16_r11.log  9:55.06  0.21 GiB
+eta1_r10.log  5:29.69  0.21 GiB
+eta1_r11.log  5:50.59  0.21 GiB
+eta2_r10.log  5:31.15  0.21 GiB
+eta2_r11.log  5:38.84  0.21 GiB
+eta4_r10.log  6:31.82  0.21 GiB
+eta4_r11.log  6:28.50  0.21 GiB
+eta8_r10.log  7:43.63  0.21 GiB
+eta8_r11.log  7:30.60  0.21 GiB
+
+== averages
+eta  1 N:  peps: n=2 NaN=0 <F>(t_end)=0.3602±0.0030  ed: n=2 NaN=0 <F>(t_end)=0.3351±0.0006  max|PEPS-ED| of <F> = 2.51e-02
+eta  1 R:  peps: n=2 NaN=0 <F>(t_end)=0.3946±0.0081  ed: n=2 NaN=0 <F>(t_end)=0.3300±0.0057  max|PEPS-ED| of <F> = 6.46e-02
+eta  1 E:  peps: n=2 NaN=0 <F>(t_end)=0.2664±0.0037  ed: n=2 NaN=0 <F>(t_end)=0.2875±0.0012  max|PEPS-ED| of <F> = 2.98e-02
+eta  2 N:  peps: n=2 NaN=0 <F>(t_end)=0.3327±0.0061  ed: n=2 NaN=0 <F>(t_end)=0.3144±0.0027  max|PEPS-ED| of <F> = 2.65e-02
+eta  2 R:  peps: n=2 NaN=0 <F>(t_end)=0.3577±0.0061  ed: n=2 NaN=0 <F>(t_end)=0.3088±0.0030  max|PEPS-ED| of <F> = 4.89e-02
+eta  2 E:  peps: n=2 NaN=0 <F>(t_end)=0.2789±0.0012  ed: n=2 NaN=0 <F>(t_end)=0.2785±0.0032  max|PEPS-ED| of <F> = 1.06e-02
+eta  4 N:  peps: n=2 NaN=0 <F>(t_end)=0.3959±0.0016  ed: n=2 NaN=0 <F>(t_end)=0.3779±0.0094  max|PEPS-ED| of <F> = 1.80e-02
+eta  4 R:  peps: n=2 NaN=0 <F>(t_end)=0.4050±0.0082  ed: n=2 NaN=0 <F>(t_end)=0.3796±0.0209  max|PEPS-ED| of <F> = 2.54e-02
+eta  4 E:  peps: n=2 NaN=0 <F>(t_end)=0.4128±0.0066  ed: n=2 NaN=0 <F>(t_end)=0.3922±0.0219  max|PEPS-ED| of <F> = 2.24e-02
+eta  8 N:  peps: n=2 NaN=0 <F>(t_end)=0.4480±0.0138  ed: n=2 NaN=0 <F>(t_end)=0.4471±0.0135  max|PEPS-ED| of <F> = 3.36e-03
+eta  8 R:  peps: n=2 NaN=0 <F>(t_end)=0.4541±0.0172  ed: n=2 NaN=0 <F>(t_end)=0.4490±0.0179  max|PEPS-ED| of <F> = 5.03e-03
+eta  8 E:  peps: n=2 NaN=0 <F>(t_end)=0.6478±0.0948  ed: n=2 NaN=0 <F>(t_end)=0.6456±0.0962  max|PEPS-ED| of <F> = 4.05e-03
+eta 16 N:  peps: n=2 NaN=0 <F>(t_end)=0.4811±0.0080  ed: n=2 NaN=0 <F>(t_end)=0.4811±0.0079  max|PEPS-ED| of <F> = 5.00e-04
+eta 16 R:  peps: n=2 NaN=0 <F>(t_end)=0.4064±0.0043  ed: n=2 NaN=0 <F>(t_end)=0.4062±0.0045  max|PEPS-ED| of <F> = 2.62e-04
+eta 16 E:  peps: n=2 NaN=0 <F>(t_end)=0.8148±0.0043  ed: n=2 NaN=0 <F>(t_end)=0.8146±0.0044  max|PEPS-ED| of <F> = 6.78e-04
+
+run time per realisation (all 5 eta, sum of single-thread wall seconds):
+  peps: r=10: 53.2 min, r=11: 53.4 min
+  ed: r=10: 34.9 min, r=11: 35.2 min
+wrote out/timing_L4/averages.npz

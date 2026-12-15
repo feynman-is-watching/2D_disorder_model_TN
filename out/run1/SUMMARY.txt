@@ -1,0 +1,16 @@
+== PEPS batch check
+jobs 300: ok 300, missing 0, with a failed check 0
+logs of earlier attempts kept in logs/runs: 0
+undefined read-outs (stored as NaN; expected now and then, do not re-run for them): 18 in 5 runs;  runs with unconverged BP: 0
+run time and peak memory per kind of run (median; minutes, GiB):
+  L10_Phi+     n =   30     16.3 min   0.33 GiB (largest 0.33)
+  L16_Phi+     n =   30     31.7 min   0.43 GiB (largest 0.44)
+  L4_Phi+      n =  150     11.4 min   1.12 GiB (largest 1.98)
+  L5_Phi+      n =   30      7.7 min   0.28 GiB (largest 0.28)
+  L6_Phi+      n =   30      9.3 min   0.29 GiB (largest 0.29)
+  L8_Phi+      n =   30     12.9 min   0.30 GiB (largest 0.31)
+wrote out/run1/peps/MANIFEST.csv
+ALL JOBS PRESENT AND CHECKED
+
+== ED: 150 of 150 finished with rc=0; failed: 0
+ED wall per run: mean 7.1 min, max 12.1 min, n=150

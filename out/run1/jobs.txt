@@ -1,0 +1,450 @@
+peps 16 Phi+ 1 10 4 0
+peps 16 Phi+ 2 10 4 0
+peps 16 Phi+ 4 10 4 0
+peps 16 Phi+ 8 10 4 0
+peps 16 Phi+ 16 10 4 0
+peps 16 Phi+ 1 11 4 0
+peps 16 Phi+ 2 11 4 0
+peps 16 Phi+ 4 11 4 0
+peps 16 Phi+ 8 11 4 0
+peps 16 Phi+ 16 11 4 0
+peps 16 Phi+ 1 12 4 0
+peps 16 Phi+ 2 12 4 0
+peps 16 Phi+ 4 12 4 0
+peps 16 Phi+ 8 12 4 0
+peps 16 Phi+ 16 12 4 0
+peps 16 Phi+ 1 13 4 0
+peps 16 Phi+ 2 13 4 0
+peps 16 Phi+ 4 13 4 0
+peps 16 Phi+ 8 13 4 0
+peps 16 Phi+ 16 13 4 0
+peps 16 Phi+ 1 14 4 0
+peps 16 Phi+ 2 14 4 0
+peps 16 Phi+ 4 14 4 0
+peps 16 Phi+ 8 14 4 0
+peps 16 Phi+ 16 14 4 0
+peps 16 Phi+ 1 15 4 0
+peps 16 Phi+ 2 15 4 0
+peps 16 Phi+ 4 15 4 0
+peps 16 Phi+ 8 15 4 0
+peps 16 Phi+ 16 15 4 0
+peps 10 Phi+ 1 10 4 0
+peps 10 Phi+ 2 10 4 0
+peps 10 Phi+ 4 10 4 0
+peps 10 Phi+ 8 10 4 0
+peps 10 Phi+ 16 10 4 0
+peps 10 Phi+ 1 11 4 0
+peps 10 Phi+ 2 11 4 0
+peps 10 Phi+ 4 11 4 0
+peps 10 Phi+ 8 11 4 0
+peps 10 Phi+ 16 11 4 0
+peps 10 Phi+ 1 12 4 0
+peps 10 Phi+ 2 12 4 0
+peps 10 Phi+ 4 12 4 0
+peps 10 Phi+ 8 12 4 0
+peps 10 Phi+ 16 12 4 0
+peps 10 Phi+ 1 13 4 0
+peps 10 Phi+ 2 13 4 0
+peps 10 Phi+ 4 13 4 0
+peps 10 Phi+ 8 13 4 0
+peps 10 Phi+ 16 13 4 0
+peps 10 Phi+ 1 14 4 0
+peps 10 Phi+ 2 14 4 0
+peps 10 Phi+ 4 14 4 0
+peps 10 Phi+ 8 14 4 0
+peps 10 Phi+ 16 14 4 0
+peps 10 Phi+ 1 15 4 0
+peps 10 Phi+ 2 15 4 0
+peps 10 Phi+ 4 15 4 0
+peps 10 Phi+ 8 15 4 0
+peps 10 Phi+ 16 15 4 0
+peps 8 Phi+ 1 10 4 0
+peps 8 Phi+ 2 10 4 0
+peps 8 Phi+ 4 10 4 0
+peps 8 Phi+ 8 10 4 0
+peps 8 Phi+ 16 10 4 0
+peps 8 Phi+ 1 11 4 0
+peps 8 Phi+ 2 11 4 0
+peps 8 Phi+ 4 11 4 0
+peps 8 Phi+ 8 11 4 0
+peps 8 Phi+ 16 11 4 0
+peps 8 Phi+ 1 12 4 0
+peps 8 Phi+ 2 12 4 0
+peps 8 Phi+ 4 12 4 0
+peps 8 Phi+ 8 12 4 0
+peps 8 Phi+ 16 12 4 0
+peps 8 Phi+ 1 13 4 0
+peps 8 Phi+ 2 13 4 0
+peps 8 Phi+ 4 13 4 0
+peps 8 Phi+ 8 13 4 0
+peps 8 Phi+ 16 13 4 0
+peps 8 Phi+ 1 14 4 0
+peps 8 Phi+ 2 14 4 0
+peps 8 Phi+ 4 14 4 0
+peps 8 Phi+ 8 14 4 0
+peps 8 Phi+ 16 14 4 0
+peps 8 Phi+ 1 15 4 0
+peps 8 Phi+ 2 15 4 0
+peps 8 Phi+ 4 15 4 0
+peps 8 Phi+ 8 15 4 0
+peps 8 Phi+ 16 15 4 0
+peps 6 Phi+ 1 10 4 0
+peps 6 Phi+ 2 10 4 0
+peps 6 Phi+ 4 10 4 0
+peps 6 Phi+ 8 10 4 0
+peps 6 Phi+ 16 10 4 0
+peps 6 Phi+ 1 11 4 0
+peps 6 Phi+ 2 11 4 0
+peps 6 Phi+ 4 11 4 0
+peps 6 Phi+ 8 11 4 0
+peps 6 Phi+ 16 11 4 0
+peps 6 Phi+ 1 12 4 0
+peps 6 Phi+ 2 12 4 0
+peps 6 Phi+ 4 12 4 0
+peps 6 Phi+ 8 12 4 0
+peps 6 Phi+ 16 12 4 0
+peps 6 Phi+ 1 13 4 0
+peps 6 Phi+ 2 13 4 0
+peps 6 Phi+ 4 13 4 0
+peps 6 Phi+ 8 13 4 0
+peps 6 Phi+ 16 13 4 0
+peps 6 Phi+ 1 14 4 0
+peps 6 Phi+ 2 14 4 0
+peps 6 Phi+ 4 14 4 0
+peps 6 Phi+ 8 14 4 0
+peps 6 Phi+ 16 14 4 0
+peps 6 Phi+ 1 15 4 0
+peps 6 Phi+ 2 15 4 0
+peps 6 Phi+ 4 15 4 0
+peps 6 Phi+ 8 15 4 0
+peps 6 Phi+ 16 15 4 0
+peps 5 Phi+ 1 10 4 0
+peps 5 Phi+ 2 10 4 0
+peps 5 Phi+ 4 10 4 0
+peps 5 Phi+ 8 10 4 0
+peps 5 Phi+ 16 10 4 0
+peps 5 Phi+ 1 11 4 0
+peps 5 Phi+ 2 11 4 0
+peps 5 Phi+ 4 11 4 0
+peps 5 Phi+ 8 11 4 0
+peps 5 Phi+ 16 11 4 0
+peps 5 Phi+ 1 12 4 0
+peps 5 Phi+ 2 12 4 0
+peps 5 Phi+ 4 12 4 0
+peps 5 Phi+ 8 12 4 0
+peps 5 Phi+ 16 12 4 0
+peps 5 Phi+ 1 13 4 0
+peps 5 Phi+ 2 13 4 0
+peps 5 Phi+ 4 13 4 0
+peps 5 Phi+ 8 13 4 0
+peps 5 Phi+ 16 13 4 0
+peps 5 Phi+ 1 14 4 0
+peps 5 Phi+ 2 14 4 0
+peps 5 Phi+ 4 14 4 0
+peps 5 Phi+ 8 14 4 0
+peps 5 Phi+ 16 14 4 0
+peps 5 Phi+ 1 15 4 0
+peps 5 Phi+ 2 15 4 0
+peps 5 Phi+ 4 15 4 0
+peps 5 Phi+ 8 15 4 0
+peps 5 Phi+ 16 15 4 0
+peps 4 Phi+ 16 10 10 1
+ed 16 10
+peps 4 Phi+ 8 10 10 1
+ed 8 10
+peps 4 Phi+ 4 10 10 1
+ed 4 10
+peps 4 Phi+ 2 10 10 1
+ed 2 10
+peps 4 Phi+ 1 10 10 1
+ed 1 10
+peps 4 Phi+ 16 11 10 1
+ed 16 11
+peps 4 Phi+ 8 11 10 1
+ed 8 11
+peps 4 Phi+ 4 11 10 1
+ed 4 11
+peps 4 Phi+ 2 11 10 1
+ed 2 11
+peps 4 Phi+ 1 11 10 1
+ed 1 11
+peps 4 Phi+ 16 12 10 1
+ed 16 12
+peps 4 Phi+ 8 12 10 1
+ed 8 12
+peps 4 Phi+ 4 12 10 1
+ed 4 12
+peps 4 Phi+ 2 12 10 1
+ed 2 12
+peps 4 Phi+ 1 12 10 1
+ed 1 12
+peps 4 Phi+ 16 13 10 1
+ed 16 13
+peps 4 Phi+ 8 13 10 1
+ed 8 13
+peps 4 Phi+ 4 13 10 1
+ed 4 13
+peps 4 Phi+ 2 13 10 1
+ed 2 13
+peps 4 Phi+ 1 13 10 1
+ed 1 13
+peps 4 Phi+ 16 14 10 1
+ed 16 14
+peps 4 Phi+ 8 14 10 1
+ed 8 14
+peps 4 Phi+ 4 14 10 1
+ed 4 14
+peps 4 Phi+ 2 14 10 1
+ed 2 14
+peps 4 Phi+ 1 14 10 1
+ed 1 14
+peps 4 Phi+ 16 15 10 1
+ed 16 15
+peps 4 Phi+ 8 15 10 1
+ed 8 15
+peps 4 Phi+ 4 15 10 1
+ed 4 15
+peps 4 Phi+ 2 15 10 1
+ed 2 15
+peps 4 Phi+ 1 15 10 1
+ed 1 15
+peps 4 Phi+ 16 16 10 1
+ed 16 16
+peps 4 Phi+ 8 16 10 1
+ed 8 16
+peps 4 Phi+ 4 16 10 1
+ed 4 16
+peps 4 Phi+ 2 16 10 1
+ed 2 16
+peps 4 Phi+ 1 16 10 1
+ed 1 16
+peps 4 Phi+ 16 17 10 1
+ed 16 17
+peps 4 Phi+ 8 17 10 1
+ed 8 17
+peps 4 Phi+ 4 17 10 1
+ed 4 17
+peps 4 Phi+ 2 17 10 1
+ed 2 17
+peps 4 Phi+ 1 17 10 1
+ed 1 17
+peps 4 Phi+ 16 18 10 1
+ed 16 18
+peps 4 Phi+ 8 18 10 1
+ed 8 18
+peps 4 Phi+ 4 18 10 1
+ed 4 18
+peps 4 Phi+ 2 18 10 1
+ed 2 18
+peps 4 Phi+ 1 18 10 1
+ed 1 18
+peps 4 Phi+ 16 19 10 1
+ed 16 19
+peps 4 Phi+ 8 19 10 1
+ed 8 19
+peps 4 Phi+ 4 19 10 1
+ed 4 19
+peps 4 Phi+ 2 19 10 1
+ed 2 19
+peps 4 Phi+ 1 19 10 1
+ed 1 19
+peps 4 Phi+ 16 20 10 1
+ed 16 20
+peps 4 Phi+ 8 20 10 1
+ed 8 20
+peps 4 Phi+ 4 20 10 1
+ed 4 20
+peps 4 Phi+ 2 20 10 1
+ed 2 20
+peps 4 Phi+ 1 20 10 1
+ed 1 20
+peps 4 Phi+ 16 21 10 1
+ed 16 21
+peps 4 Phi+ 8 21 10 1
+ed 8 21
+peps 4 Phi+ 4 21 10 1
+ed 4 21
+peps 4 Phi+ 2 21 10 1
+ed 2 21
+peps 4 Phi+ 1 21 10 1
+ed 1 21
+peps 4 Phi+ 16 22 10 1
+ed 16 22
+peps 4 Phi+ 8 22 10 1
+ed 8 22
+peps 4 Phi+ 4 22 10 1
+ed 4 22
+peps 4 Phi+ 2 22 10 1
+ed 2 22
+peps 4 Phi+ 1 22 10 1
+ed 1 22
+peps 4 Phi+ 16 23 10 1
+ed 16 23
+peps 4 Phi+ 8 23 10 1
+ed 8 23
+peps 4 Phi+ 4 23 10 1
+ed 4 23
+peps 4 Phi+ 2 23 10 1
+ed 2 23
+peps 4 Phi+ 1 23 10 1
+ed 1 23
+peps 4 Phi+ 16 24 10 1
+ed 16 24
+peps 4 Phi+ 8 24 10 1
+ed 8 24
+peps 4 Phi+ 4 24 10 1
+ed 4 24
+peps 4 Phi+ 2 24 10 1
+ed 2 24
+peps 4 Phi+ 1 24 10 1
+ed 1 24
+peps 4 Phi+ 16 25 10 1
+ed 16 25
+peps 4 Phi+ 8 25 10 1
+ed 8 25
+peps 4 Phi+ 4 25 10 1
+ed 4 25
+peps 4 Phi+ 2 25 10 1
+ed 2 25
+peps 4 Phi+ 1 25 10 1
+ed 1 25
+peps 4 Phi+ 16 26 10 1
+ed 16 26
+peps 4 Phi+ 8 26 10 1
+ed 8 26
+peps 4 Phi+ 4 26 10 1
+ed 4 26
+peps 4 Phi+ 2 26 10 1
+ed 2 26
+peps 4 Phi+ 1 26 10 1
+ed 1 26
+peps 4 Phi+ 16 27 10 1
+ed 16 27
+peps 4 Phi+ 8 27 10 1
+ed 8 27
+peps 4 Phi+ 4 27 10 1
+ed 4 27
+peps 4 Phi+ 2 27 10 1
+ed 2 27
+peps 4 Phi+ 1 27 10 1
+ed 1 27
+peps 4 Phi+ 16 28 10 1
+ed 16 28
+peps 4 Phi+ 8 28 10 1
+ed 8 28
+peps 4 Phi+ 4 28 10 1
+ed 4 28
+peps 4 Phi+ 2 28 10 1
+ed 2 28
+peps 4 Phi+ 1 28 10 1
+ed 1 28
+peps 4 Phi+ 16 29 10 1
+ed 16 29
+peps 4 Phi+ 8 29 10 1
+ed 8 29
+peps 4 Phi+ 4 29 10 1
+ed 4 29
+peps 4 Phi+ 2 29 10 1
+ed 2 29
+peps 4 Phi+ 1 29 10 1
+ed 1 29
+peps 4 Phi+ 16 30 10 1
+ed 16 30
+peps 4 Phi+ 8 30 10 1
+ed 8 30
+peps 4 Phi+ 4 30 10 1
+ed 4 30
+peps 4 Phi+ 2 30 10 1
+ed 2 30
+peps 4 Phi+ 1 30 10 1
+ed 1 30
+peps 4 Phi+ 16 31 10 1
+ed 16 31
+peps 4 Phi+ 8 31 10 1
+ed 8 31
+peps 4 Phi+ 4 31 10 1
+ed 4 31
+peps 4 Phi+ 2 31 10 1
+ed 2 31
+peps 4 Phi+ 1 31 10 1
+ed 1 31
+peps 4 Phi+ 16 32 10 1
+ed 16 32
+peps 4 Phi+ 8 32 10 1
+ed 8 32
+peps 4 Phi+ 4 32 10 1
+ed 4 32
+peps 4 Phi+ 2 32 10 1
+ed 2 32
+peps 4 Phi+ 1 32 10 1
+ed 1 32
+peps 4 Phi+ 16 33 10 1
+ed 16 33
+peps 4 Phi+ 8 33 10 1
+ed 8 33
+peps 4 Phi+ 4 33 10 1
+ed 4 33
+peps 4 Phi+ 2 33 10 1
+ed 2 33
+peps 4 Phi+ 1 33 10 1
+ed 1 33
+peps 4 Phi+ 16 34 10 1
+ed 16 34
+peps 4 Phi+ 8 34 10 1
+ed 8 34
+peps 4 Phi+ 4 34 10 1
+ed 4 34
+peps 4 Phi+ 2 34 10 1
+ed 2 34
+peps 4 Phi+ 1 34 10 1
+ed 1 34
+peps 4 Phi+ 16 35 10 1
+ed 16 35
+peps 4 Phi+ 8 35 10 1
+ed 8 35
+peps 4 Phi+ 4 35 10 1
+ed 4 35
+peps 4 Phi+ 2 35 10 1
+ed 2 35
+peps 4 Phi+ 1 35 10 1
+ed 1 35
+peps 4 Phi+ 16 36 10 1
+ed 16 36
+peps 4 Phi+ 8 36 10 1
+ed 8 36
+peps 4 Phi+ 4 36 10 1
+ed 4 36
+peps 4 Phi+ 2 36 10 1
+ed 2 36
+peps 4 Phi+ 1 36 10 1
+ed 1 36
+peps 4 Phi+ 16 37 10 1
+ed 16 37
+peps 4 Phi+ 8 37 10 1
+ed 8 37
+peps 4 Phi+ 4 37 10 1
+ed 4 37
+peps 4 Phi+ 2 37 10 1
+ed 2 37
+peps 4 Phi+ 1 37 10 1
+ed 1 37
+peps 4 Phi+ 16 38 10 1
+ed 16 38
+peps 4 Phi+ 8 38 10 1
+ed 8 38
+peps 4 Phi+ 4 38 10 1
+ed 4 38
+peps 4 Phi+ 2 38 10 1
+ed 2 38
+peps 4 Phi+ 1 38 10 1
+ed 1 38
+peps 4 Phi+ 16 39 10 1
+ed 16 39
+peps 4 Phi+ 8 39 10 1
+ed 8 39
+peps 4 Phi+ 4 39 10 1
+ed 4 39
+peps 4 Phi+ 2 39 10 1
+ed 2 39
+peps 4 Phi+ 1 39 10 1
+ed 1 39

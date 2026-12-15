@@ -1,0 +1,33 @@
+/home/rpfhfxm3256/miniforge3/envs/tn-ent/lib/python3.12/site-packages/cotengra/hyperoptimizers/hyper.py:36: UserWarning: Couldn't import `kahypar` - skipping from default hyper optimizer and using basic `labels` method instead. `kahypar` is highly recommended for the best quality contraction paths.
+  warnings.warn(
+progress output 1/56 t=0.2000 elapsed=122s max_bond=8 cum_N=8.3e-13
+progress output 11/56 t=2.0000 elapsed=242s max_bond=8 cum_N=2.0e-05
+progress output 21/56 t=3.8000 elapsed=436s max_bond=8 cum_N=1.3e-03
+progress output 31/56 t=5.6000 elapsed=621s max_bond=8 cum_N=5.6e-03
+progress output 41/56 t=7.4000 elapsed=658s max_bond=8 cum_N=1.3e-02
+progress output 51/56 t=9.2000 elapsed=695s max_bond=8 cum_N=2.1e-02
+progress output 56/56 t=10.0000 elapsed=714s max_bond=8 cum_N=2.5e-02
+done L4_hx0.5_J1_Phi+_D8/eta1_r0019.npz: wall 714.2s (forward 20.7, N 112.8, R 121.2, E 459.4), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+	Command being timed: "/home/rpfhfxm3256/miniforge3/envs/tn-ent/bin/python scripts/run_peps_pulse.py --L 4 --bell Phi+ --J 1 --eta 1 --r 19 --tmax 10 --D 8 --dense --out /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/peps"
+	User time (seconds): 739.64
+	System time (seconds): 13.50
+	Percent of CPU this job got: 104%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 11:57.42
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1171088
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 1443786
+	Voluntary context switches: 1616275
+	Involuntary context switches: 1286
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 416
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

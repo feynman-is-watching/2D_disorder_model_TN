@@ -1,0 +1,12 @@
+2026-12-14T12:49:15Z start: 10 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/timing_L4/jobs_peps.txt, 10 at a time, host scqi-node08
+2026-12-14T12:59:52Z L4_Phi+_eta1_r10 rc=0 sec=637 done L4_hx0.5_J1_Phi+_D8/eta1_r0010.npz: wall 631.1s (forward 17.2, N 101.7, R 110.1, E 401.9), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T12:59:52Z L4_Phi+_eta1_r11 rc=0 sec=637 done L4_hx0.5_J1_Phi+_D8/eta1_r0011.npz: wall 631.3s (forward 17.4, N 101.4, R 110.1, E 402.4), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T12:59:56Z L4_Phi+_eta8_r10 rc=0 sec=641 done L4_hx0.5_J1_Phi+_D8/eta8_r0010.npz: wall 634.8s (forward 17.1, N 103.9, R 113.3, E 400.3), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T12:59:58Z L4_Phi+_eta4_r10 rc=0 sec=643 done L4_hx0.5_J1_Phi+_D8/eta4_r0010.npz: wall 636.9s (forward 17.1, N 104.6, R 113.0, E 402.1), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T12:59:58Z L4_Phi+_eta16_r11 rc=0 sec=643 done L4_hx0.5_J1_Phi+_D8/eta16_r0011.npz: wall 637.5s (forward 17.5, N 104.2, R 112.2, E 403.5), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T12:59:59Z L4_Phi+_eta16_r10 rc=0 sec=644 done L4_hx0.5_J1_Phi+_D8/eta16_r0010.npz: wall 638.3s (forward 17.1, N 104.7, R 111.7, E 404.7), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T13:00:00Z L4_Phi+_eta4_r11 rc=0 sec=645 done L4_hx0.5_J1_Phi+_D8/eta4_r0011.npz: wall 639.5s (forward 17.0, N 104.8, R 112.7, E 405.0), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T13:00:06Z L4_Phi+_eta2_r11 rc=0 sec=651 done L4_hx0.5_J1_Phi+_D8/eta2_r0011.npz: wall 645.8s (forward 17.0, N 106.2, R 114.4, E 408.2), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T13:00:09Z L4_Phi+_eta8_r11 rc=0 sec=654 done L4_hx0.5_J1_Phi+_D8/eta8_r0011.npz: wall 647.9s (forward 17.4, N 104.9, R 113.7, E 411.7), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T13:00:15Z L4_Phi+_eta2_r10 rc=0 sec=660 done L4_hx0.5_J1_Phi+_D8/eta2_r0010.npz: wall 653.8s (forward 17.1, N 107.4, R 115.0, E 414.3), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T13:00:15Z end of this pass: 10 results on disk

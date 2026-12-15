@@ -1,0 +1,900 @@
+2026-12-14T21:50:09Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.6JHcYb, 1 at a time, host scqi-node08
+2026-12-14T21:50:09Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.43WqRP, 1 at a time, host scqi-node08
+2026-12-14T21:50:09Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.hNbCAV, 1 at a time, host scqi-node08
+2026-12-14T21:50:09Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.KIE5Ri, 1 at a time, host scqi-node08
+2026-12-14T21:50:09Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.QuS11Q, 1 at a time, host scqi-node08
+2026-12-14T21:50:09Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.4J0XeZ, 1 at a time, host scqi-node08
+2026-12-14T21:50:09Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.7PvTTh, 1 at a time, host scqi-node08
+2026-12-14T21:50:09Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.P6Z9AT, 1 at a time, host scqi-node08
+2026-12-14T21:50:09Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.dGXOdv, 1 at a time, host scqi-node08
+2026-12-14T21:50:09Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.LbpJZX, 1 at a time, host scqi-node08
+2026-12-14T21:50:09Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.qOcaI7, 1 at a time, host scqi-node08
+2026-12-14T21:50:09Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.mKahoJ, 1 at a time, host scqi-node08
+2026-12-14T21:50:09Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.pWlACm, 1 at a time, host scqi-node08
+2026-12-14T21:50:09Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.fqqDlk, 1 at a time, host scqi-node08
+2026-12-14T21:50:09Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.eLY8BE, 1 at a time, host scqi-node08
+2026-12-14T21:50:09Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.uvNMIH, 1 at a time, host scqi-node08
+2026-12-14T21:50:09Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.pfFNOe, 1 at a time, host scqi-node08
+2026-12-14T21:50:09Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.CKFhem, 1 at a time, host scqi-node08
+2026-12-14T21:50:09Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.F9gfia, 1 at a time, host scqi-node08
+2026-12-14T21:50:09Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.Fb7Aep, 1 at a time, host scqi-node08
+2026-12-14T22:20:44Z L16_Phi+_eta16_r11 rc=0 sec=1835 done L16_hx0.5_J1_Phi+_D8/eta16_r0011.npz: wall 1825.8s (forward 174.0, N 199.7, R 137.6, E 1313.9), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T22:20:44Z end of this pass: 1 results on disk
+2026-12-14T22:20:45Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.qotj39, 1 at a time, host scqi-node08
+2026-12-14T22:20:45Z L16_Phi+_eta16_r10 rc=0 sec=1836 done L16_hx0.5_J1_Phi+_D8/eta16_r0010.npz: wall 1827.2s (forward 174.1, N 199.4, R 138.2, E 1314.7), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T22:20:46Z end of this pass: 2 results on disk
+2026-12-14T22:20:46Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.ijWX2T, 1 at a time, host scqi-node08
+2026-12-14T22:20:51Z L16_Phi+_eta16_r13 rc=0 sec=1842 done L16_hx0.5_J1_Phi+_D8/eta16_r0013.npz: wall 1832.6s (forward 174.0, N 206.5, R 140.4, E 1311.0), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T22:20:51Z end of this pass: 3 results on disk
+2026-12-14T22:20:51Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.XJykrf, 1 at a time, host scqi-node08
+2026-12-14T22:21:00Z L16_Phi+_eta16_r12 rc=0 sec=1851 done L16_hx0.5_J1_Phi+_D8/eta16_r0012.npz: wall 1841.6s (forward 175.3, N 207.9, R 139.4, E 1318.3), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T22:21:00Z end of this pass: 4 results on disk
+2026-12-14T22:21:00Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.BxGh5u, 1 at a time, host scqi-node08
+2026-12-14T22:21:08Z L16_Phi+_eta8_r12 rc=0 sec=1859 done L16_hx0.5_J1_Phi+_D8/eta8_r0012.npz: wall 1849.6s (forward 174.0, N 213.5, R 147.1, E 1314.2), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T22:21:08Z end of this pass: 5 results on disk
+2026-12-14T22:21:08Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.hQkGeW, 1 at a time, host scqi-node08
+2026-12-14T22:21:19Z L16_Phi+_eta8_r10 rc=0 sec=1870 done L16_hx0.5_J1_Phi+_D8/eta8_r0010.npz: wall 1862.3s (forward 174.0, N 212.7, R 147.0, E 1328.0), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T22:21:19Z end of this pass: 6 results on disk
+2026-12-14T22:21:20Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.JLV1Er, 1 at a time, host scqi-node08
+2026-12-14T22:21:23Z L16_Phi+_eta8_r13 rc=0 sec=1874 done L16_hx0.5_J1_Phi+_D8/eta8_r0013.npz: wall 1864.9s (forward 174.9, N 216.0, R 146.5, E 1326.8), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T22:21:23Z end of this pass: 7 results on disk
+2026-12-14T22:21:23Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.4VQa32, 1 at a time, host scqi-node08
+2026-12-14T22:21:39Z L16_Phi+_eta8_r11 rc=0 sec=1890 done L16_hx0.5_J1_Phi+_D8/eta8_r0011.npz: wall 1881.2s (forward 172.5, N 218.8, R 148.7, E 1340.4), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T22:21:39Z end of this pass: 8 results on disk
+2026-12-14T22:21:40Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.rsh15O, 1 at a time, host scqi-node08
+2026-12-14T22:21:41Z L16_Phi+_eta4_r12 rc=0 sec=1892 done L16_hx0.5_J1_Phi+_D8/eta4_r0012.npz: wall 1882.7s (forward 173.1, N 223.0, R 154.1, E 1331.8), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T22:21:41Z end of this pass: 9 results on disk
+2026-12-14T22:21:41Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.Yj58PV, 1 at a time, host scqi-node08
+2026-12-14T22:21:42Z L16_Phi+_eta4_r13 rc=0 sec=1893 done L16_hx0.5_J1_Phi+_D8/eta4_r0013.npz: wall 1884.2s (forward 171.9, N 224.7, R 154.4, E 1332.5), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T22:21:42Z end of this pass: 10 results on disk
+2026-12-14T22:21:43Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.qSq837, 1 at a time, host scqi-node08
+2026-12-14T22:21:50Z L16_Phi+_eta2_r13 rc=0 sec=1901 done L16_hx0.5_J1_Phi+_D8/eta2_r0013.npz: wall 1894.0s (forward 174.1, N 227.6, R 158.0, E 1333.6), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T22:21:50Z end of this pass: 11 results on disk
+2026-12-14T22:21:51Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.7fASoA, 1 at a time, host scqi-node08
+2026-12-14T22:21:56Z L16_Phi+_eta1_r12 rc=0 sec=1907 done L16_hx0.5_J1_Phi+_D8/eta1_r0012.npz: wall 1897.5s (forward 172.2, N 231.4, R 161.8, E 1331.5), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T22:21:56Z end of this pass: 12 results on disk
+2026-12-14T22:21:56Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.mUwC2G, 1 at a time, host scqi-node08
+2026-12-14T22:22:00Z L16_Phi+_eta4_r10 rc=0 sec=1911 done L16_hx0.5_J1_Phi+_D8/eta4_r0010.npz: wall 1901.8s (forward 172.9, N 225.2, R 153.8, E 1349.1), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T22:22:00Z end of this pass: 13 results on disk
+2026-12-14T22:22:00Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.h2wKqv, 1 at a time, host scqi-node08
+2026-12-14T22:22:04Z L16_Phi+_eta1_r11 rc=0 sec=1915 done L16_hx0.5_J1_Phi+_D8/eta1_r0011.npz: wall 1906.1s (forward 173.2, N 230.4, R 163.2, E 1338.6), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T22:22:04Z end of this pass: 14 results on disk
+2026-12-14T22:22:05Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.JeJWWo, 1 at a time, host scqi-node08
+2026-12-14T22:22:07Z L16_Phi+_eta2_r10 rc=0 sec=1918 done L16_hx0.5_J1_Phi+_D8/eta2_r0010.npz: wall 1909.0s (forward 172.7, N 228.1, R 159.3, E 1348.2), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T22:22:07Z end of this pass: 15 results on disk
+2026-12-14T22:22:07Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.17Rakd, 1 at a time, host scqi-node08
+2026-12-14T22:22:08Z L16_Phi+_eta4_r11 rc=0 sec=1919 done L16_hx0.5_J1_Phi+_D8/eta4_r0011.npz: wall 1909.6s (forward 172.7, N 226.8, R 156.5, E 1352.8), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T22:22:08Z end of this pass: 16 results on disk
+2026-12-14T22:22:08Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.b2oPyg, 1 at a time, host scqi-node08
+2026-12-14T22:22:11Z L16_Phi+_eta2_r12 rc=0 sec=1922 done L16_hx0.5_J1_Phi+_D8/eta2_r0012.npz: wall 1913.0s (forward 173.9, N 229.3, R 161.6, E 1347.5), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T22:22:11Z end of this pass: 17 results on disk
+2026-12-14T22:22:11Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.ZZAvwH, 1 at a time, host scqi-node08
+2026-12-14T22:22:13Z L16_Phi+_eta1_r10 rc=0 sec=1924 done L16_hx0.5_J1_Phi+_D8/eta1_r0010.npz: wall 1917.4s (forward 174.1, N 231.0, R 162.3, E 1349.4), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T22:22:13Z end of this pass: 18 results on disk
+2026-12-14T22:22:14Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.t9b9jU, 1 at a time, host scqi-node08
+2026-12-14T22:22:16Z L16_Phi+_eta2_r11 rc=0 sec=1927 done L16_hx0.5_J1_Phi+_D8/eta2_r0011.npz: wall 1919.1s (forward 173.2, N 231.8, R 159.2, E 1354.2), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T22:22:16Z end of this pass: 19 results on disk
+2026-12-14T22:22:16Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.qbsLbQ, 1 at a time, host scqi-node08
+2026-12-14T22:23:27Z L16_Phi+_eta1_r13 rc=0 sec=1998 done L16_hx0.5_J1_Phi+_D8/eta1_r0013.npz: wall 1988.7s (forward 179.3, N 236.2, R 168.9, E 1403.5), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T22:23:27Z end of this pass: 20 results on disk
+2026-12-14T22:23:27Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.Z7Jero, 1 at a time, host scqi-node08
+2026-12-14T22:37:49Z L10_Phi+_eta16_r10 rc=0 sec=942 done L10_hx0.5_J1_Phi+_D8/eta16_r0010.npz: wall 937.4s (forward 62.2, N 153.8, R 90.7, E 630.2), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T22:37:49Z end of this pass: 21 results on disk
+2026-12-14T22:37:49Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.lQKORW, 1 at a time, host scqi-node08
+2026-12-14T22:38:12Z L10_Phi+_eta1_r10 rc=0 sec=981 done L10_hx0.5_J1_Phi+_D8/eta1_r0010.npz: wall 978.1s (forward 62.6, N 168.1, R 99.7, E 647.4), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T22:38:12Z end of this pass: 22 results on disk
+2026-12-14T22:38:12Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.vlvDoC, 1 at a time, host scqi-node08
+2026-12-14T22:38:16Z L10_Phi+_eta2_r10 rc=0 sec=980 done L10_hx0.5_J1_Phi+_D8/eta2_r0010.npz: wall 976.8s (forward 62.5, N 167.2, R 97.1, E 649.7), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T22:38:16Z end of this pass: 23 results on disk
+2026-12-14T22:38:16Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.CNkd9x, 1 at a time, host scqi-node08
+2026-12-14T22:38:18Z L10_Phi+_eta4_r10 rc=0 sec=978 done L10_hx0.5_J1_Phi+_D8/eta4_r0010.npz: wall 974.6s (forward 62.6, N 165.2, R 98.5, E 647.8), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T22:38:18Z end of this pass: 25 results on disk
+2026-12-14T22:38:18Z L10_Phi+_eta8_r10 rc=0 sec=973 done L10_hx0.5_J1_Phi+_D8/eta8_r0010.npz: wall 970.1s (forward 62.9, N 163.1, R 96.0, E 647.6), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T22:38:18Z end of this pass: 25 results on disk
+2026-12-14T22:38:18Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.NwyWCK, 1 at a time, host scqi-node08
+2026-12-14T22:38:19Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.OYW1Fi, 1 at a time, host scqi-node08
+2026-12-14T22:38:33Z L10_Phi+_eta8_r11 rc=0 sec=977 done L10_hx0.5_J1_Phi+_D8/eta8_r0011.npz: wall 973.8s (forward 63.0, N 165.3, R 95.7, E 649.5), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T22:38:33Z end of this pass: 26 results on disk
+2026-12-14T22:38:33Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.1mw3Dm, 1 at a time, host scqi-node08
+2026-12-14T22:38:33Z L10_Phi+_eta4_r11 rc=0 sec=979 done L10_hx0.5_J1_Phi+_D8/eta4_r0011.npz: wall 977.1s (forward 62.5, N 167.5, R 97.8, E 649.0), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T22:38:33Z end of this pass: 27 results on disk
+2026-12-14T22:38:34Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.DoNBeL, 1 at a time, host scqi-node08
+2026-12-14T22:38:36Z L10_Phi+_eta2_r11 rc=0 sec=984 done L10_hx0.5_J1_Phi+_D8/eta2_r0011.npz: wall 981.2s (forward 63.0, N 165.6, R 100.3, E 651.9), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T22:38:36Z end of this pass: 28 results on disk
+2026-12-14T22:38:36Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.bsWLaQ, 1 at a time, host scqi-node08
+2026-12-14T22:38:38Z L10_Phi+_eta1_r11 rc=0 sec=990 done L10_hx0.5_J1_Phi+_D8/eta1_r0011.npz: wall 987.0s (forward 62.9, N 171.4, R 100.7, E 651.6), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T22:38:38Z end of this pass: 29 results on disk
+2026-12-14T22:38:39Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.8iTEBU, 1 at a time, host scqi-node08
+2026-12-14T22:39:35Z L10_Phi+_eta16_r11 rc=0 sec=968 done L10_hx0.5_J1_Phi+_D8/eta16_r0011.npz: wall 964.1s (forward 64.7, N 152.7, R 92.7, E 653.4), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T22:39:35Z end of this pass: 30 results on disk
+2026-12-14T22:39:35Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.0sIxKr, 1 at a time, host scqi-node08
+2026-12-14T22:51:46Z L16_Phi+_eta16_r14 rc=0 sec=1838 done L16_hx0.5_J1_Phi+_D8/eta16_r0014.npz: wall 1834.7s (forward 173.3, N 194.5, R 136.9, E 1329.3), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T22:51:46Z end of this pass: 31 results on disk
+2026-12-14T22:51:46Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.SJdIDm, 1 at a time, host scqi-node08
+2026-12-14T22:52:19Z L16_Phi+_eta16_r15 rc=0 sec=1836 done L16_hx0.5_J1_Phi+_D8/eta16_r0015.npz: wall 1833.4s (forward 172.9, N 205.4, R 137.8, E 1316.6), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T22:52:19Z end of this pass: 32 results on disk
+2026-12-14T22:52:19Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.QlmJ1U, 1 at a time, host scqi-node08
+2026-12-14T22:52:50Z L16_Phi+_eta4_r14 rc=0 sec=1919 done L16_hx0.5_J1_Phi+_D8/eta4_r0014.npz: wall 1915.9s (forward 175.1, N 226.1, R 155.2, E 1358.8), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T22:52:50Z end of this pass: 33 results on disk
+2026-12-14T22:52:51Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.WkyiN0, 1 at a time, host scqi-node08
+2026-12-14T22:52:55Z L16_Phi+_eta2_r14 rc=0 sec=1929 done L16_hx0.5_J1_Phi+_D8/eta2_r0014.npz: wall 1926.2s (forward 174.2, N 228.9, R 158.0, E 1364.5), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T22:52:55Z end of this pass: 34 results on disk
+2026-12-14T22:52:55Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.L2D2D7, 1 at a time, host scqi-node08
+2026-12-14T22:53:04Z L16_Phi+_eta8_r15 rc=0 sec=1883 done L16_hx0.5_J1_Phi+_D8/eta8_r0015.npz: wall 1879.7s (forward 173.3, N 213.8, R 145.6, E 1346.4), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T22:53:04Z end of this pass: 35 results on disk
+2026-12-14T22:53:04Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.yCEV4z, 1 at a time, host scqi-node08
+2026-12-14T22:53:05Z L16_Phi+_eta8_r14 rc=0 sec=1925 done L16_hx0.5_J1_Phi+_D8/eta8_r0014.npz: wall 1922.2s (forward 179.4, N 220.9, R 151.5, E 1369.6), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T22:53:05Z end of this pass: 36 results on disk
+2026-12-14T22:53:06Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.sX6NaV, 1 at a time, host scqi-node08
+2026-12-14T22:53:12Z L16_Phi+_eta2_r15 rc=0 sec=1909 done L16_hx0.5_J1_Phi+_D8/eta2_r0015.npz: wall 1906.3s (forward 174.1, N 224.8, R 158.1, E 1348.6), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T22:53:12Z end of this pass: 37 results on disk
+2026-12-14T22:53:13Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.M42nKP, 1 at a time, host scqi-node08
+2026-12-14T22:53:14Z L16_Phi+_eta1_r14 rc=0 sec=1949 done L16_hx0.5_J1_Phi+_D8/eta1_r0014.npz: wall 1946.2s (forward 176.6, N 232.7, R 163.2, E 1373.0), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T22:53:14Z end of this pass: 38 results on disk
+2026-12-14T22:53:14Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.lXm2XT, 1 at a time, host scqi-node08
+2026-12-14T22:53:44Z L16_Phi+_eta4_r15 rc=0 sec=1924 done L16_hx0.5_J1_Phi+_D8/eta4_r0015.npz: wall 1921.0s (forward 176.5, N 225.0, R 153.6, E 1365.0), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T22:53:44Z end of this pass: 39 results on disk
+2026-12-14T22:53:44Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.hD3WG8, 1 at a time, host scqi-node08
+2026-12-14T22:53:48Z L16_Phi+_eta1_r15 rc=0 sec=1948 done L16_hx0.5_J1_Phi+_D8/eta1_r0015.npz: wall 1945.0s (forward 174.8, N 230.6, R 162.5, E 1376.4), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T22:53:48Z end of this pass: 40 results on disk
+2026-12-14T22:53:48Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.ZTqQga, 1 at a time, host scqi-node08
+2026-12-14T22:54:14Z L10_Phi+_eta1_r12 rc=0 sec=985 done L10_hx0.5_J1_Phi+_D8/eta1_r0012.npz: wall 981.4s (forward 62.9, N 168.0, R 101.7, E 648.5), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T22:54:14Z end of this pass: 41 results on disk
+2026-12-14T22:54:14Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.7B17IH, 1 at a time, host scqi-node08
+2026-12-14T22:54:19Z L10_Phi+_eta16_r12 rc=0 sec=960 done L10_hx0.5_J1_Phi+_D8/eta16_r0012.npz: wall 957.3s (forward 63.3, N 158.2, R 94.1, E 641.5), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T22:54:19Z end of this pass: 42 results on disk
+2026-12-14T22:54:19Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.GEqxj1, 1 at a time, host scqi-node08
+2026-12-14T22:54:32Z L10_Phi+_eta8_r12 rc=0 sec=974 done L10_hx0.5_J1_Phi+_D8/eta8_r0012.npz: wall 970.2s (forward 63.7, N 165.9, R 97.8, E 642.5), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T22:54:32Z end of this pass: 43 results on disk
+2026-12-14T22:54:32Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.f4C3SB, 1 at a time, host scqi-node08
+2026-12-14T22:54:37Z L10_Phi+_eta4_r12 rc=0 sec=981 done L10_hx0.5_J1_Phi+_D8/eta4_r0012.npz: wall 978.7s (forward 63.2, N 167.9, R 99.8, E 647.5), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T22:54:37Z end of this pass: 44 results on disk
+2026-12-14T22:54:38Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.Sv3uc7, 1 at a time, host scqi-node08
+2026-12-14T22:54:39Z L10_Phi+_eta2_r12 rc=0 sec=987 done L10_hx0.5_J1_Phi+_D8/eta2_r0012.npz: wall 984.1s (forward 63.6, N 168.7, R 101.4, E 650.0), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T22:54:39Z end of this pass: 45 results on disk
+2026-12-14T22:54:40Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.cIPIx8, 1 at a time, host scqi-node08
+2026-12-14T22:54:51Z L10_Phi+_eta8_r13 rc=0 sec=972 done L10_hx0.5_J1_Phi+_D8/eta8_r0013.npz: wall 969.0s (forward 63.2, N 162.8, R 95.7, E 647.0), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T22:54:51Z end of this pass: 46 results on disk
+2026-12-14T22:54:51Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.GoNfgb, 1 at a time, host scqi-node08
+2026-12-14T22:54:56Z L10_Phi+_eta2_r13 rc=0 sec=982 done L10_hx0.5_J1_Phi+_D8/eta2_r0013.npz: wall 979.9s (forward 63.2, N 168.2, R 101.1, E 647.2), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T22:54:56Z end of this pass: 47 results on disk
+2026-12-14T22:54:57Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.djKUVU, 1 at a time, host scqi-node08
+2026-12-14T22:55:01Z L10_Phi+_eta1_r13 rc=0 sec=988 done L10_hx0.5_J1_Phi+_D8/eta1_r0013.npz: wall 984.5s (forward 63.7, N 169.0, R 101.7, E 649.7), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T22:55:01Z end of this pass: 48 results on disk
+2026-12-14T22:55:01Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.mpIuM1, 1 at a time, host scqi-node08
+2026-12-14T22:55:06Z L10_Phi+_eta4_r13 rc=0 sec=990 done L10_hx0.5_J1_Phi+_D8/eta4_r0013.npz: wall 986.5s (forward 63.7, N 170.0, R 100.7, E 651.8), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T22:55:06Z end of this pass: 49 results on disk
+2026-12-14T22:55:06Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.tKuelA, 1 at a time, host scqi-node08
+2026-12-14T22:55:20Z L10_Phi+_eta16_r13 rc=0 sec=945 done L10_hx0.5_J1_Phi+_D8/eta16_r0013.npz: wall 941.2s (forward 63.5, N 157.3, R 93.5, E 626.6), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T22:55:20Z end of this pass: 50 results on disk
+2026-12-14T22:55:20Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.kWTQdG, 1 at a time, host scqi-node08
+2026-12-14T23:07:12Z L8_Phi+_eta16_r10 rc=0 sec=752 done L8_hx0.5_J1_Phi+_D8/eta16_r0010.npz: wall 749.1s (forward 38.8, N 142.7, R 82.8, E 484.5), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:07:12Z end of this pass: 51 results on disk
+2026-12-14T23:07:12Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.2ezHqx, 1 at a time, host scqi-node08
+2026-12-14T23:07:20Z L8_Phi+_eta2_r10 rc=0 sec=781 done L8_hx0.5_J1_Phi+_D8/eta2_r0010.npz: wall 777.6s (forward 39.3, N 154.8, R 86.7, E 496.5), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:07:20Z end of this pass: 52 results on disk
+2026-12-14T23:07:20Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.DTJca4, 1 at a time, host scqi-node08
+2026-12-14T23:07:23Z L8_Phi+_eta8_r10 rc=0 sec=765 done L8_hx0.5_J1_Phi+_D8/eta8_r0010.npz: wall 762.4s (forward 38.5, N 148.9, R 82.9, E 491.9), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:07:23Z end of this pass: 53 results on disk
+2026-12-14T23:07:24Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.0uDOzV, 1 at a time, host scqi-node08
+2026-12-14T23:07:26Z L8_Phi+_eta4_r10 rc=0 sec=774 done L8_hx0.5_J1_Phi+_D8/eta4_r0010.npz: wall 770.7s (forward 38.6, N 152.7, R 86.3, E 492.9), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:07:26Z end of this pass: 54 results on disk
+2026-12-14T23:07:26Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.rpTSTD, 1 at a time, host scqi-node08
+2026-12-14T23:07:32Z L8_Phi+_eta1_r10 rc=0 sec=798 done L8_hx0.5_J1_Phi+_D8/eta1_r0010.npz: wall 794.3s (forward 40.4, N 156.7, R 90.4, E 506.5), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:07:32Z end of this pass: 55 results on disk
+2026-12-14T23:07:32Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.9yADl3, 1 at a time, host scqi-node08
+2026-12-14T23:07:47Z L8_Phi+_eta1_r11 rc=0 sec=776 done L8_hx0.5_J1_Phi+_D8/eta1_r0011.npz: wall 772.7s (forward 38.6, N 153.2, R 87.7, E 492.9), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:07:47Z end of this pass: 56 results on disk
+2026-12-14T23:07:47Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.0MWObT, 1 at a time, host scqi-node08
+2026-12-14T23:07:51Z L8_Phi+_eta2_r11 rc=0 sec=774 done L8_hx0.5_J1_Phi+_D8/eta2_r0011.npz: wall 771.0s (forward 38.2, N 150.9, R 87.9, E 493.8), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:07:51Z end of this pass: 57 results on disk
+2026-12-14T23:07:51Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.tLM0rZ, 1 at a time, host scqi-node08
+2026-12-14T23:07:58Z L8_Phi+_eta4_r11 rc=0 sec=777 done L8_hx0.5_J1_Phi+_D8/eta4_r0011.npz: wall 773.5s (forward 39.3, N 151.8, R 88.6, E 493.6), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:07:58Z end of this pass: 58 results on disk
+2026-12-14T23:07:58Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.Cy4BJU, 1 at a time, host scqi-node08
+2026-12-14T23:07:59Z L8_Phi+_eta16_r11 rc=0 sec=759 done L8_hx0.5_J1_Phi+_D8/eta16_r0011.npz: wall 755.5s (forward 39.4, N 145.1, R 85.2, E 485.4), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:07:59Z end of this pass: 59 results on disk
+2026-12-14T23:07:59Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.SgCLv3, 1 at a time, host scqi-node08
+2026-12-14T23:08:03Z L8_Phi+_eta8_r11 rc=0 sec=777 done L8_hx0.5_J1_Phi+_D8/eta8_r0011.npz: wall 773.5s (forward 39.2, N 152.1, R 86.8, E 495.2), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:08:03Z end of this pass: 60 results on disk
+2026-12-14T23:08:03Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.uEkPnO, 1 at a time, host scqi-node08
+2026-12-14T23:08:37Z L10_Phi+_eta1_r14 rc=0 sec=1011 done L10_hx0.5_J1_Phi+_D8/eta1_r0014.npz: wall 1007.4s (forward 65.1, N 173.8, R 103.7, E 664.6), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:08:37Z end of this pass: 61 results on disk
+2026-12-14T23:08:38Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.JVKdLm, 1 at a time, host scqi-node08
+2026-12-14T23:09:07Z L10_Phi+_eta16_r14 rc=0 sec=963 done L10_hx0.5_J1_Phi+_D8/eta16_r0014.npz: wall 959.8s (forward 64.2, N 153.1, R 96.2, E 646.0), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:09:07Z L10_Phi+_eta2_r14 rc=0 sec=1008 done L10_hx0.5_J1_Phi+_D8/eta2_r0014.npz: wall 1005.1s (forward 65.6, N 172.2, R 104.1, E 662.9), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:09:07Z end of this pass: 63 results on disk
+2026-12-14T23:09:07Z end of this pass: 63 results on disk
+2026-12-14T23:09:07Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.WI2Tmx, 1 at a time, host scqi-node08
+2026-12-14T23:09:07Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.Pc0xAT, 1 at a time, host scqi-node08
+2026-12-14T23:09:21Z L10_Phi+_eta8_r14 rc=0 sec=986 done L10_hx0.5_J1_Phi+_D8/eta8_r0014.npz: wall 982.6s (forward 63.6, N 168.7, R 99.1, E 650.8), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:09:21Z end of this pass: 64 results on disk
+2026-12-14T23:09:21Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.bvGg0H, 1 at a time, host scqi-node08
+2026-12-14T23:09:35Z L10_Phi+_eta4_r14 rc=0 sec=1004 done L10_hx0.5_J1_Phi+_D8/eta4_r0014.npz: wall 1000.6s (forward 65.0, N 170.0, R 102.7, E 662.5), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:09:35Z end of this pass: 65 results on disk
+2026-12-14T23:09:35Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.ru7dhM, 1 at a time, host scqi-node08
+2026-12-14T23:09:46Z L10_Phi+_eta1_r15 rc=0 sec=1000 done L10_hx0.5_J1_Phi+_D8/eta1_r0015.npz: wall 996.8s (forward 64.2, N 170.0, R 103.8, E 658.5), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:09:46Z end of this pass: 66 results on disk
+2026-12-14T23:09:46Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.sG1oUT, 1 at a time, host scqi-node08
+2026-12-14T23:09:51Z L10_Phi+_eta4_r15 rc=0 sec=997 done L10_hx0.5_J1_Phi+_D8/eta4_r0015.npz: wall 994.1s (forward 64.9, N 170.1, R 100.8, E 657.9), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:09:51Z end of this pass: 67 results on disk
+2026-12-14T23:09:52Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.Of54DI, 1 at a time, host scqi-node08
+2026-12-14T23:09:54Z L10_Phi+_eta16_r15 rc=0 sec=966 done L10_hx0.5_J1_Phi+_D8/eta16_r0015.npz: wall 962.4s (forward 65.1, N 161.2, R 96.7, E 639.0), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:09:54Z end of this pass: 68 results on disk
+2026-12-14T23:09:54Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.loHxB0, 1 at a time, host scqi-node08
+2026-12-14T23:09:55Z L10_Phi+_eta2_r15 rc=0 sec=1002 done L10_hx0.5_J1_Phi+_D8/eta2_r0015.npz: wall 999.1s (forward 64.2, N 171.0, R 102.2, E 661.4), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:09:55Z end of this pass: 69 results on disk
+2026-12-14T23:09:55Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.e31t96, 1 at a time, host scqi-node08
+2026-12-14T23:10:17Z L10_Phi+_eta8_r15 rc=0 sec=993 done L10_hx0.5_J1_Phi+_D8/eta8_r0015.npz: wall 989.4s (forward 65.8, N 166.1, R 99.4, E 657.8), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:10:17Z end of this pass: 70 results on disk
+2026-12-14T23:10:17Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.rdBUDl, 1 at a time, host scqi-node08
+2026-12-14T23:20:18Z L8_Phi+_eta8_r12 rc=0 sec=772 done L8_hx0.5_J1_Phi+_D8/eta8_r0012.npz: wall 769.2s (forward 39.5, N 152.4, R 87.7, E 489.4), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:20:18Z end of this pass: 71 results on disk
+2026-12-14T23:20:19Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.8B0Wm7, 1 at a time, host scqi-node08
+2026-12-14T23:20:24Z L8_Phi+_eta1_r12 rc=0 sec=791 done L8_hx0.5_J1_Phi+_D8/eta1_r0012.npz: wall 788.5s (forward 39.1, N 156.3, R 90.5, E 502.4), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:20:24Z end of this pass: 72 results on disk
+2026-12-14T23:20:25Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.rB0s9i, 1 at a time, host scqi-node08
+2026-12-14T23:20:26Z L8_Phi+_eta4_r12 rc=0 sec=782 done L8_hx0.5_J1_Phi+_D8/eta4_r0012.npz: wall 779.8s (forward 39.0, N 155.0, R 87.7, E 497.8), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:20:27Z end of this pass: 74 results on disk
+2026-12-14T23:20:27Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.BtecDj, 1 at a time, host scqi-node08
+2026-12-14T23:20:27Z L8_Phi+_eta2_r12 rc=0 sec=787 done L8_hx0.5_J1_Phi+_D8/eta2_r0012.npz: wall 783.6s (forward 39.3, N 155.5, R 90.1, E 498.5), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:20:27Z end of this pass: 74 results on disk
+2026-12-14T23:20:27Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.hbPYud, 1 at a time, host scqi-node08
+2026-12-14T23:20:30Z L8_Phi+_eta16_r12 rc=0 sec=778 done L8_hx0.5_J1_Phi+_D8/eta16_r0012.npz: wall 775.2s (forward 40.1, N 149.8, R 85.1, E 500.0), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:20:30Z end of this pass: 75 results on disk
+2026-12-14T23:20:31Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.Kx0Qv4, 1 at a time, host scqi-node08
+2026-12-14T23:20:38Z L8_Phi+_eta16_r13 rc=0 sec=755 done L8_hx0.5_J1_Phi+_D8/eta16_r0013.npz: wall 751.5s (forward 38.7, N 149.0, R 85.3, E 478.4), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:20:38Z end of this pass: 76 results on disk
+2026-12-14T23:20:38Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.C7IPzP, 1 at a time, host scqi-node08
+2026-12-14T23:20:51Z L8_Phi+_eta1_r13 rc=0 sec=784 done L8_hx0.5_J1_Phi+_D8/eta1_r0013.npz: wall 781.2s (forward 38.9, N 155.8, R 90.1, E 496.1), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:20:51Z end of this pass: 77 results on disk
+2026-12-14T23:20:51Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.2xEySL, 1 at a time, host scqi-node08
+2026-12-14T23:20:54Z L8_Phi+_eta2_r13 rc=0 sec=783 done L8_hx0.5_J1_Phi+_D8/eta2_r0013.npz: wall 779.2s (forward 38.8, N 155.4, R 87.4, E 497.3), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:20:54Z end of this pass: 78 results on disk
+2026-12-14T23:20:54Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.r9uAfI, 1 at a time, host scqi-node08
+2026-12-14T23:20:56Z L8_Phi+_eta4_r13 rc=0 sec=778 done L8_hx0.5_J1_Phi+_D8/eta4_r0013.npz: wall 774.6s (forward 38.7, N 155.3, R 87.6, E 492.8), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:20:56Z end of this pass: 79 results on disk
+2026-12-14T23:20:56Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.wmIxHk, 1 at a time, host scqi-node08
+2026-12-14T23:21:01Z L8_Phi+_eta8_r13 rc=0 sec=782 done L8_hx0.5_J1_Phi+_D8/eta8_r0013.npz: wall 778.3s (forward 38.4, N 155.2, R 87.1, E 497.4), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:21:01Z end of this pass: 80 results on disk
+2026-12-14T23:21:01Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.Nq784B, 1 at a time, host scqi-node08
+2026-12-14T23:21:42Z L8_Phi+_eta1_r14 rc=0 sec=784 done L8_hx0.5_J1_Phi+_D8/eta1_r0014.npz: wall 780.6s (forward 39.0, N 155.4, R 90.6, E 495.4), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:21:42Z end of this pass: 81 results on disk
+2026-12-14T23:21:42Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.Ty5CCQ, 1 at a time, host scqi-node08
+2026-12-14T23:22:11Z L8_Phi+_eta16_r14 rc=0 sec=756 done L8_hx0.5_J1_Phi+_D8/eta16_r0014.npz: wall 752.8s (forward 39.4, N 141.7, R 84.4, E 486.9), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:22:11Z end of this pass: 82 results on disk
+2026-12-14T23:22:11Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.0RYwuu, 1 at a time, host scqi-node08
+2026-12-14T23:22:14Z L8_Phi+_eta8_r14 rc=0 sec=773 done L8_hx0.5_J1_Phi+_D8/eta8_r0014.npz: wall 768.9s (forward 38.4, N 151.1, R 84.8, E 494.3), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:22:14Z end of this pass: 83 results on disk
+2026-12-14T23:22:14Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.3Kt0Xd, 1 at a time, host scqi-node08
+2026-12-14T23:22:15Z L8_Phi+_eta4_r14 rc=0 sec=788 done L8_hx0.5_J1_Phi+_D8/eta4_r0014.npz: wall 785.0s (forward 39.4, N 156.3, R 88.1, E 500.9), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:22:15Z end of this pass: 84 results on disk
+2026-12-14T23:22:16Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.VMLG8H, 1 at a time, host scqi-node08
+2026-12-14T23:22:16Z L8_Phi+_eta2_r14 rc=0 sec=789 done L8_hx0.5_J1_Phi+_D8/eta2_r0014.npz: wall 785.7s (forward 39.5, N 156.1, R 91.4, E 498.4), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:22:16Z end of this pass: 85 results on disk
+2026-12-14T23:22:16Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.IgdKbB, 1 at a time, host scqi-node08
+2026-12-14T23:22:48Z L8_Phi+_eta16_r15 rc=0 sec=751 done L8_hx0.5_J1_Phi+_D8/eta16_r0015.npz: wall 747.9s (forward 39.2, N 147.2, R 83.4, E 477.9), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:22:48Z end of this pass: 86 results on disk
+2026-12-14T23:22:49Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.6SlVhF, 1 at a time, host scqi-node08
+2026-12-14T23:22:52Z L8_Phi+_eta1_r15 rc=0 sec=786 done L8_hx0.5_J1_Phi+_D8/eta1_r0015.npz: wall 782.5s (forward 39.4, N 153.0, R 89.1, E 500.7), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:22:52Z end of this pass: 87 results on disk
+2026-12-14T23:22:53Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.Ahjiqz, 1 at a time, host scqi-node08
+2026-12-14T23:22:59Z L8_Phi+_eta4_r15 rc=0 sec=785 done L8_hx0.5_J1_Phi+_D8/eta4_r0015.npz: wall 782.0s (forward 39.4, N 154.9, R 89.9, E 497.5), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:22:59Z end of this pass: 89 results on disk
+2026-12-14T23:23:00Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.9yN2PC, 1 at a time, host scqi-node08
+2026-12-14T23:23:00Z L8_Phi+_eta8_r15 rc=0 sec=785 done L8_hx0.5_J1_Phi+_D8/eta8_r0015.npz: wall 781.2s (forward 39.5, N 152.8, R 86.6, E 502.1), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:23:00Z end of this pass: 89 results on disk
+2026-12-14T23:23:00Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.aHMOE5, 1 at a time, host scqi-node08
+2026-12-14T23:23:10Z L8_Phi+_eta2_r15 rc=0 sec=798 done L8_hx0.5_J1_Phi+_D8/eta2_r0015.npz: wall 794.2s (forward 40.0, N 157.4, R 91.7, E 504.8), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:23:10Z end of this pass: 90 results on disk
+2026-12-14T23:23:10Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.I6ZhkA, 1 at a time, host scqi-node08
+2026-12-14T23:29:35Z L6_Phi+_eta16_r10 rc=0 sec=544 done L6_hx0.5_J1_Phi+_D8/eta16_r0010.npz: wall 540.7s (forward 20.2, N 118.9, R 67.7, E 333.8), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:29:35Z end of this pass: 91 results on disk
+2026-12-14T23:29:35Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.SqC5iv, 1 at a time, host scqi-node08
+2026-12-14T23:29:40Z L6_Phi+_eta1_r10 rc=0 sec=561 done L6_hx0.5_J1_Phi+_D8/eta1_r0010.npz: wall 557.6s (forward 20.4, N 123.3, R 69.7, E 344.0), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:29:40Z end of this pass: 92 results on disk
+2026-12-14T23:29:40Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.LqnjAx, 1 at a time, host scqi-node08
+2026-12-14T23:29:45Z L6_Phi+_eta8_r10 rc=0 sec=558 done L6_hx0.5_J1_Phi+_D8/eta8_r0010.npz: wall 554.2s (forward 20.3, N 122.4, R 68.3, E 343.0), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:29:45Z end of this pass: 93 results on disk
+2026-12-14T23:29:45Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.EUwSje, 1 at a time, host scqi-node08
+2026-12-14T23:29:48Z L6_Phi+_eta2_r10 rc=0 sec=563 done L6_hx0.5_J1_Phi+_D8/eta2_r0010.npz: wall 560.2s (forward 20.3, N 125.0, R 69.5, E 345.2), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:29:48Z end of this pass: 94 results on disk
+2026-12-14T23:29:48Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.4p8uvt, 1 at a time, host scqi-node08
+2026-12-14T23:29:49Z L6_Phi+_eta4_r10 rc=0 sec=562 done L6_hx0.5_J1_Phi+_D8/eta4_r0010.npz: wall 558.7s (forward 20.0, N 125.6, R 69.3, E 343.6), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:29:49Z end of this pass: 95 results on disk
+2026-12-14T23:29:49Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.73xlqa, 1 at a time, host scqi-node08
+2026-12-14T23:30:05Z L6_Phi+_eta1_r11 rc=0 sec=567 done L6_hx0.5_J1_Phi+_D8/eta1_r0011.npz: wall 563.0s (forward 20.0, N 127.1, R 69.2, E 346.4), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:30:05Z end of this pass: 96 results on disk
+2026-12-14T23:30:05Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.Z8YtDz, 1 at a time, host scqi-node08
+2026-12-14T23:30:13Z L6_Phi+_eta2_r11 rc=0 sec=562 done L6_hx0.5_J1_Phi+_D8/eta2_r0011.npz: wall 559.1s (forward 20.0, N 124.0, R 69.5, E 345.3), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:30:14Z end of this pass: 97 results on disk
+2026-12-14T23:30:14Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.tBka9Q, 1 at a time, host scqi-node08
+2026-12-14T23:30:15Z L6_Phi+_eta16_r11 rc=0 sec=554 done L6_hx0.5_J1_Phi+_D8/eta16_r0011.npz: wall 549.8s (forward 20.3, N 121.8, R 70.6, E 336.9), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:30:15Z end of this pass: 98 results on disk
+2026-12-14T23:30:15Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.zTc2oq, 1 at a time, host scqi-node08
+2026-12-14T23:30:16Z L6_Phi+_eta8_r11 rc=0 sec=560 done L6_hx0.5_J1_Phi+_D8/eta8_r0011.npz: wall 556.6s (forward 20.1, N 125.3, R 69.2, E 341.9), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:30:16Z end of this pass: 99 results on disk
+2026-12-14T23:30:16Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.spVhnD, 1 at a time, host scqi-node08
+2026-12-14T23:30:25Z L6_Phi+_eta4_r11 rc=0 sec=571 done L6_hx0.5_J1_Phi+_D8/eta4_r0011.npz: wall 568.2s (forward 20.7, N 126.4, R 69.0, E 351.8), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:30:25Z end of this pass: 100 results on disk
+2026-12-14T23:30:25Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.kj3MqS, 1 at a time, host scqi-node08
+2026-12-14T23:31:08Z L6_Phi+_eta1_r12 rc=0 sec=566 done L6_hx0.5_J1_Phi+_D8/eta1_r0012.npz: wall 561.9s (forward 19.8, N 125.4, R 71.1, E 345.5), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:31:08Z end of this pass: 101 results on disk
+2026-12-14T23:31:08Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.PYrEyJ, 1 at a time, host scqi-node08
+2026-12-14T23:31:28Z L6_Phi+_eta16_r12 rc=0 sec=552 done L6_hx0.5_J1_Phi+_D8/eta16_r0012.npz: wall 548.9s (forward 20.6, N 118.5, R 65.6, E 344.1), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:31:28Z end of this pass: 102 results on disk
+2026-12-14T23:31:29Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.QWrQLu, 1 at a time, host scqi-node08
+2026-12-14T23:31:33Z L6_Phi+_eta8_r12 rc=0 sec=557 done L6_hx0.5_J1_Phi+_D8/eta8_r0012.npz: wall 554.0s (forward 20.2, N 124.1, R 70.6, E 339.0), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:31:33Z end of this pass: 103 results on disk
+2026-12-14T23:31:33Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.vIsrNX, 1 at a time, host scqi-node08
+2026-12-14T23:31:39Z L6_Phi+_eta2_r12 rc=0 sec=568 done L6_hx0.5_J1_Phi+_D8/eta2_r0012.npz: wall 564.8s (forward 19.9, N 126.6, R 70.6, E 347.4), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:31:39Z end of this pass: 104 results on disk
+2026-12-14T23:31:39Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.yIsx2J, 1 at a time, host scqi-node08
+2026-12-14T23:31:40Z L6_Phi+_eta4_r12 rc=0 sec=566 done L6_hx0.5_J1_Phi+_D8/eta4_r0012.npz: wall 563.2s (forward 20.0, N 125.5, R 68.3, E 349.1), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:31:40Z end of this pass: 105 results on disk
+2026-12-14T23:31:41Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.QVttR3, 1 at a time, host scqi-node08
+2026-12-14T23:32:12Z L6_Phi+_eta2_r13 rc=0 sec=559 done L6_hx0.5_J1_Phi+_D8/eta2_r0013.npz: wall 556.2s (forward 20.3, N 123.1, R 68.8, E 343.9), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:32:12Z end of this pass: 106 results on disk
+2026-12-14T23:32:12Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.301ndw, 1 at a time, host scqi-node08
+2026-12-14T23:32:14Z L6_Phi+_eta16_r13 rc=0 sec=544 done L6_hx0.5_J1_Phi+_D8/eta16_r0013.npz: wall 540.8s (forward 20.3, N 120.3, R 66.4, E 333.5), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:32:14Z end of this pass: 107 results on disk
+2026-12-14T23:32:14Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.B2Bwxz, 1 at a time, host scqi-node08
+2026-12-14T23:32:15Z L6_Phi+_eta1_r13 rc=0 sec=566 done L6_hx0.5_J1_Phi+_D8/eta1_r0013.npz: wall 562.9s (forward 20.6, N 124.0, R 70.0, E 348.1), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:32:15Z end of this pass: 108 results on disk
+2026-12-14T23:32:15Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.sZrabb, 1 at a time, host scqi-node08
+2026-12-14T23:32:24Z L6_Phi+_eta8_r13 rc=0 sec=564 done L6_hx0.5_J1_Phi+_D8/eta8_r0013.npz: wall 561.4s (forward 20.8, N 124.3, R 68.8, E 347.3), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:32:24Z end of this pass: 109 results on disk
+2026-12-14T23:32:25Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.ZtDAvL, 1 at a time, host scqi-node08
+2026-12-14T23:32:30Z L6_Phi+_eta4_r13 rc=0 sec=570 done L6_hx0.5_J1_Phi+_D8/eta4_r0013.npz: wall 567.5s (forward 20.6, N 124.9, R 69.8, E 351.9), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:32:30Z end of this pass: 110 results on disk
+2026-12-14T23:32:31Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.HuUmxd, 1 at a time, host scqi-node08
+2026-12-14T23:38:34Z L5_Phi+_eta16_r10 rc=0 sec=413 done L5_hx0.5_J1_Phi+_D8/eta16_r0010.npz: wall 410.0s (forward 12.9, N 93.4, R 52.6, E 250.9), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:38:34Z end of this pass: 111 results on disk
+2026-12-14T23:38:35Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.CdWuwE, 1 at a time, host scqi-node08
+2026-12-14T23:38:48Z L5_Phi+_eta1_r10 rc=0 sec=460 done L5_hx0.5_J1_Phi+_D8/eta1_r0010.npz: wall 456.1s (forward 12.8, N 95.6, R 97.8, E 249.7), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:38:48Z end of this pass: 112 results on disk
+2026-12-14T23:38:48Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.icZylW, 1 at a time, host scqi-node08
+2026-12-14T23:38:58Z L6_Phi+_eta16_r14 rc=0 sec=549 done L6_hx0.5_J1_Phi+_D8/eta16_r0014.npz: wall 546.0s (forward 20.4, N 118.6, R 70.4, E 336.4), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:38:58Z end of this pass: 113 results on disk
+2026-12-14T23:38:58Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.hyGNSO, 1 at a time, host scqi-node08
+2026-12-14T23:39:01Z L6_Phi+_eta2_r14 rc=0 sec=561 done L6_hx0.5_J1_Phi+_D8/eta2_r0014.npz: wall 557.9s (forward 20.3, N 124.0, R 69.3, E 344.0), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:39:01Z end of this pass: 114 results on disk
+2026-12-14T23:39:01Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.57KChZ, 1 at a time, host scqi-node08
+2026-12-14T23:39:06Z L6_Phi+_eta1_r14 rc=0 sec=571 done L6_hx0.5_J1_Phi+_D8/eta1_r0014.npz: wall 566.9s (forward 20.6, N 127.2, R 71.3, E 347.6), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:39:06Z end of this pass: 115 results on disk
+2026-12-14T23:39:06Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.5564QT, 1 at a time, host scqi-node08
+2026-12-14T23:39:10Z L5_Phi+_eta2_r10 rc=0 sec=461 done L5_hx0.5_J1_Phi+_D8/eta2_r0010.npz: wall 457.7s (forward 13.2, N 95.3, R 98.8, E 250.3), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:39:10Z end of this pass: 116 results on disk
+2026-12-14T23:39:10Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.jAprdB, 1 at a time, host scqi-node08
+2026-12-14T23:39:15Z L6_Phi+_eta8_r14 rc=0 sec=567 done L6_hx0.5_J1_Phi+_D8/eta8_r0014.npz: wall 563.6s (forward 20.6, N 127.8, R 71.4, E 343.6), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:39:15Z end of this pass: 117 results on disk
+2026-12-14T23:39:15Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.oX4zB5, 1 at a time, host scqi-node08
+2026-12-14T23:39:20Z L6_Phi+_eta4_r14 rc=0 sec=575 done L6_hx0.5_J1_Phi+_D8/eta4_r0014.npz: wall 571.7s (forward 21.0, N 128.5, R 73.3, E 348.7), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:39:20Z end of this pass: 118 results on disk
+2026-12-14T23:39:20Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.5ydGXF, 1 at a time, host scqi-node08
+2026-12-14T23:39:21Z L5_Phi+_eta4_r10 rc=0 sec=468 done L5_hx0.5_J1_Phi+_D8/eta4_r0010.npz: wall 464.9s (forward 13.5, N 96.7, R 99.8, E 254.7), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:39:21Z end of this pass: 119 results on disk
+2026-12-14T23:39:22Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.JCoSTv, 1 at a time, host scqi-node08
+2026-12-14T23:39:22Z L5_Phi+_eta8_r10 rc=0 sec=463 done L5_hx0.5_J1_Phi+_D8/eta8_r0010.npz: wall 459.9s (forward 13.2, N 95.9, R 98.2, E 252.4), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:39:22Z end of this pass: 120 results on disk
+2026-12-14T23:39:23Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.sgk0NR, 1 at a time, host scqi-node08
+2026-12-14T23:39:27Z L6_Phi+_eta1_r15 rc=0 sec=562 done L6_hx0.5_J1_Phi+_D8/eta1_r0015.npz: wall 559.1s (forward 20.2, N 125.2, R 71.1, E 342.4), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:39:27Z end of this pass: 121 results on disk
+2026-12-14T23:39:28Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.pP5wOJ, 1 at a time, host scqi-node08
+2026-12-14T23:39:37Z L6_Phi+_eta2_r15 rc=0 sec=563 done L6_hx0.5_J1_Phi+_D8/eta2_r0015.npz: wall 560.0s (forward 20.7, N 125.2, R 69.2, E 344.8), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:39:37Z end of this pass: 123 results on disk
+2026-12-14T23:39:37Z L6_Phi+_eta16_r15 rc=0 sec=552 done L6_hx0.5_J1_Phi+_D8/eta16_r0015.npz: wall 548.6s (forward 20.7, N 128.7, R 71.0, E 328.0), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:39:37Z end of this pass: 123 results on disk
+2026-12-14T23:39:38Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.nkhjXz, 1 at a time, host scqi-node08
+2026-12-14T23:39:38Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.rhCyqi, 1 at a time, host scqi-node08
+2026-12-14T23:39:43Z L6_Phi+_eta8_r15 rc=0 sec=567 done L6_hx0.5_J1_Phi+_D8/eta8_r0015.npz: wall 563.6s (forward 20.5, N 126.2, R 71.4, E 345.4), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:39:43Z end of this pass: 124 results on disk
+2026-12-14T23:39:43Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.QDjKNh, 1 at a time, host scqi-node08
+2026-12-14T23:39:45Z L6_Phi+_eta4_r15 rc=0 sec=570 done L6_hx0.5_J1_Phi+_D8/eta4_r0015.npz: wall 567.2s (forward 20.5, N 128.7, R 71.4, E 346.5), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:39:45Z end of this pass: 125 results on disk
+2026-12-14T23:39:45Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.g8rXNF, 1 at a time, host scqi-node08
+2026-12-14T23:39:53Z L5_Phi+_eta1_r11 rc=0 sec=461 done L5_hx0.5_J1_Phi+_D8/eta1_r0011.npz: wall 457.6s (forward 13.0, N 94.8, R 98.8, E 250.9), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:39:53Z end of this pass: 126 results on disk
+2026-12-14T23:39:54Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.8TDJT1, 1 at a time, host scqi-node08
+2026-12-14T23:39:55Z L5_Phi+_eta2_r11 rc=0 sec=461 done L5_hx0.5_J1_Phi+_D8/eta2_r0011.npz: wall 458.3s (forward 13.2, N 94.7, R 97.3, E 253.0), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:39:55Z end of this pass: 127 results on disk
+2026-12-14T23:39:56Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.53n5Q9, 1 at a time, host scqi-node08
+2026-12-14T23:39:57Z L5_Phi+_eta4_r11 rc=0 sec=462 done L5_hx0.5_J1_Phi+_D8/eta4_r0011.npz: wall 459.0s (forward 13.1, N 96.4, R 97.0, E 252.4), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:39:58Z end of this pass: 128 results on disk
+2026-12-14T23:39:58Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.aOSFgd, 1 at a time, host scqi-node08
+2026-12-14T23:39:58Z L5_Phi+_eta16_r11 rc=0 sec=447 done L5_hx0.5_J1_Phi+_D8/eta16_r0011.npz: wall 444.6s (forward 13.0, N 89.4, R 92.6, E 249.4), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:39:58Z end of this pass: 129 results on disk
+2026-12-14T23:39:59Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.QHqw3G, 1 at a time, host scqi-node08
+2026-12-14T23:40:07Z L5_Phi+_eta8_r11 rc=0 sec=462 done L5_hx0.5_J1_Phi+_D8/eta8_r0011.npz: wall 459.0s (forward 13.0, N 93.4, R 97.5, E 254.9), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:40:07Z end of this pass: 130 results on disk
+2026-12-14T23:40:07Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.nTCXyY, 1 at a time, host scqi-node08
+2026-12-14T23:46:23Z L5_Phi+_eta1_r12 rc=0 sec=468 done L5_hx0.5_J1_Phi+_D8/eta1_r0012.npz: wall 465.2s (forward 13.3, N 96.8, R 100.6, E 254.4), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:46:23Z end of this pass: 131 results on disk
+2026-12-14T23:46:24Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.oDRwRF, 1 at a time, host scqi-node08
+2026-12-14T23:46:35Z L5_Phi+_eta2_r12 rc=0 sec=467 done L5_hx0.5_J1_Phi+_D8/eta2_r0012.npz: wall 463.4s (forward 13.2, N 97.5, R 99.8, E 252.7), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:46:35Z end of this pass: 132 results on disk
+2026-12-14T23:46:39Z L5_Phi+_eta8_r12 rc=0 sec=458 done L5_hx0.5_J1_Phi+_D8/eta8_r0012.npz: wall 454.6s (forward 13.1, N 95.4, R 99.0, E 246.9), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:46:39Z end of this pass: 133 results on disk
+2026-12-14T23:46:40Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.AljZ0N, 1 at a time, host scqi-node08
+2026-12-14T23:46:43Z L5_Phi+_eta4_r12 rc=0 sec=465 done L5_hx0.5_J1_Phi+_D8/eta4_r0012.npz: wall 460.9s (forward 13.4, N 96.4, R 98.9, E 252.1), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:46:43Z end of this pass: 134 results on disk
+2026-12-14T23:46:53Z L5_Phi+_eta16_r12 rc=0 sec=467 done L5_hx0.5_J1_Phi+_D8/eta16_r0012.npz: wall 463.6s (forward 13.4, N 96.6, R 99.3, E 254.1), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:46:53Z end of this pass: 135 results on disk
+2026-12-14T23:46:53Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.iezPb5, 1 at a time, host scqi-node08
+2026-12-14T23:47:00Z L5_Phi+_eta1_r13 rc=0 sec=470 done L5_hx0.5_J1_Phi+_D8/eta1_r0013.npz: wall 466.8s (forward 13.2, N 97.9, R 101.9, E 253.6), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:47:00Z end of this pass: 136 results on disk
+2026-12-14T23:47:02Z L5_Phi+_eta2_r13 rc=0 sec=467 done L5_hx0.5_J1_Phi+_D8/eta2_r0013.npz: wall 463.4s (forward 13.3, N 97.3, R 99.8, E 252.8), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:47:02Z end of this pass: 137 results on disk
+2026-12-14T23:47:02Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.Z81otz, 1 at a time, host scqi-node08
+2026-12-14T23:47:04Z L5_Phi+_eta16_r13 rc=0 sec=461 done L5_hx0.5_J1_Phi+_D8/eta16_r0013.npz: wall 458.6s (forward 13.8, N 96.6, R 99.5, E 248.5), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:47:04Z end of this pass: 138 results on disk
+2026-12-14T23:47:06Z L5_Phi+_eta4_r13 rc=0 sec=466 done L5_hx0.5_J1_Phi+_D8/eta4_r0013.npz: wall 462.3s (forward 13.1, N 96.7, R 100.3, E 252.0), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:47:06Z end of this pass: 139 results on disk
+2026-12-14T23:47:06Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.1Lu3i7, 1 at a time, host scqi-node08
+2026-12-14T23:47:07Z L5_Phi+_eta8_r13 rc=0 sec=465 done L5_hx0.5_J1_Phi+_D8/eta8_r0013.npz: wall 462.4s (forward 13.1, N 97.5, R 100.4, E 251.2), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:47:07Z end of this pass: 140 results on disk
+2026-12-14T23:47:11Z L5_Phi+_eta1_r14 rc=0 sec=463 done L5_hx0.5_J1_Phi+_D8/eta1_r0014.npz: wall 460.2s (forward 13.2, N 96.1, R 99.0, E 251.7), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:47:11Z end of this pass: 141 results on disk
+2026-12-14T23:47:11Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.F6okjQ, 1 at a time, host scqi-node08
+2026-12-14T23:47:17Z L5_Phi+_eta16_r14 rc=0 sec=452 done L5_hx0.5_J1_Phi+_D8/eta16_r0014.npz: wall 448.3s (forward 13.2, N 92.7, R 94.7, E 247.6), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:47:17Z end of this pass: 142 results on disk
+2026-12-14T23:47:27Z L5_Phi+_eta4_r14 rc=0 sec=469 done L5_hx0.5_J1_Phi+_D8/eta4_r0014.npz: wall 465.4s (forward 13.3, N 97.2, R 100.6, E 254.2), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:47:27Z end of this pass: 144 results on disk
+2026-12-14T23:47:27Z L5_Phi+_eta8_r14 rc=0 sec=464 done L5_hx0.5_J1_Phi+_D8/eta8_r0014.npz: wall 461.4s (forward 13.2, N 95.7, R 99.5, E 252.9), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:47:27Z end of this pass: 144 results on disk
+2026-12-14T23:47:27Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.hWr29r, 1 at a time, host scqi-node08
+2026-12-14T23:47:30Z L5_Phi+_eta2_r14 rc=0 sec=472 done L5_hx0.5_J1_Phi+_D8/eta2_r0014.npz: wall 468.3s (forward 13.5, N 98.1, R 101.8, E 254.8), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:47:30Z end of this pass: 145 results on disk
+2026-12-14T23:47:30Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.Uci8Vj, 1 at a time, host scqi-node08
+2026-12-14T23:47:38Z L5_Phi+_eta1_r15 rc=0 sec=464 done L5_hx0.5_J1_Phi+_D8/eta1_r0015.npz: wall 461.5s (forward 13.2, N 96.2, R 99.6, E 252.2), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:47:38Z end of this pass: 146 results on disk
+2026-12-14T23:47:41Z L5_Phi+_eta16_r15 rc=0 sec=454 done L5_hx0.5_J1_Phi+_D8/eta16_r0015.npz: wall 450.8s (forward 13.4, N 93.5, R 99.5, E 244.3), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:47:41Z end of this pass: 147 results on disk
+2026-12-14T23:47:41Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.N2Qq2q, 1 at a time, host scqi-node08
+2026-12-14T23:47:42Z L5_Phi+_eta2_r15 rc=0 sec=466 done L5_hx0.5_J1_Phi+_D8/eta2_r0015.npz: wall 463.4s (forward 13.5, N 95.8, R 99.4, E 254.5), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:47:42Z end of this pass: 148 results on disk
+2026-12-14T23:47:43Z L5_Phi+_eta8_r15 rc=0 sec=464 done L5_hx0.5_J1_Phi+_D8/eta8_r0015.npz: wall 461.4s (forward 13.6, N 94.9, R 98.1, E 254.7), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:47:43Z end of this pass: 149 results on disk
+2026-12-14T23:47:44Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.12TN0L, 1 at a time, host scqi-node08
+2026-12-14T23:47:49Z L5_Phi+_eta4_r15 rc=0 sec=471 done L5_hx0.5_J1_Phi+_D8/eta4_r0015.npz: wall 467.8s (forward 14.0, N 97.2, R 99.4, E 257.0), steps 163 + 935, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:47:49Z end of this pass: 150 results on disk
+2026-12-14T23:52:36Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.LRFhbn, 1 at a time, host scqi-node08
+2026-12-14T23:53:11Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.4ghjRM, 1 at a time, host scqi-node08
+2026-12-14T23:53:43Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.pN9gCQ, 1 at a time, host scqi-node08
+2026-12-14T23:54:31Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.SObn1c, 1 at a time, host scqi-node08
+2026-12-14T23:57:04Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.guoAtP, 1 at a time, host scqi-node08
+2026-12-14T23:58:12Z L4_Phi+_eta16_r10 rc=0 sec=708 done L4_hx0.5_J1_Phi+_D8/eta16_r0010.npz: wall 704.3s (forward 19.8, N 115.0, R 124.1, E 445.3), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:58:12Z end of this pass: 151 results on disk
+2026-12-14T23:58:12Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.fXEbKl, 1 at a time, host scqi-node08
+2026-12-14T23:58:16Z L4_Phi+_eta8_r10 rc=0 sec=696 done L4_hx0.5_J1_Phi+_D8/eta8_r0010.npz: wall 693.1s (forward 19.6, N 114.0, R 121.4, E 438.0), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:58:16Z end of this pass: 152 results on disk
+2026-12-14T23:58:23Z L4_Phi+_eta1_r10 rc=0 sec=677 done L4_hx0.5_J1_Phi+_D8/eta1_r0010.npz: wall 673.6s (forward 19.5, N 109.5, R 119.9, E 424.5), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:58:23Z end of this pass: 153 results on disk
+2026-12-14T23:58:23Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.MVxOxu, 1 at a time, host scqi-node08
+2026-12-14T23:58:39Z L4_Phi+_eta16_r11 rc=0 sec=688 done L4_hx0.5_J1_Phi+_D8/eta16_r0011.npz: wall 683.9s (forward 19.4, N 114.5, R 121.1, E 428.8), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:58:39Z end of this pass: 154 results on disk
+2026-12-14T23:58:40Z L4_Phi+_eta4_r10 rc=0 sec=707 done L4_hx0.5_J1_Phi+_D8/eta4_r0010.npz: wall 703.4s (forward 19.4, N 116.5, R 124.2, E 443.1), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:58:40Z end of this pass: 155 results on disk
+2026-12-14T23:58:40Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.aoWHny, 1 at a time, host scqi-node08
+2026-12-14T23:58:59Z L4_Phi+_eta2_r10 rc=0 sec=717 done L4_hx0.5_J1_Phi+_D8/eta2_r0010.npz: wall 713.2s (forward 19.4, N 118.5, R 126.6, E 448.6), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:58:59Z end of this pass: 156 results on disk
+2026-12-14T23:59:01Z L4_Phi+_eta8_r11 rc=0 sec=694 done L4_hx0.5_J1_Phi+_D8/eta8_r0011.npz: wall 690.6s (forward 19.4, N 115.1, R 123.1, E 432.8), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:59:01Z end of this pass: 157 results on disk
+2026-12-14T23:59:02Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.XdorII, 1 at a time, host scqi-node08
+2026-12-14T23:59:16Z L4_Phi+_eta1_r11 rc=0 sec=692 done L4_hx0.5_J1_Phi+_D8/eta1_r0011.npz: wall 689.0s (forward 19.7, N 113.0, R 120.6, E 435.5), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:59:16Z end of this pass: 158 results on disk
+2026-12-14T23:59:21Z L4_Phi+_eta4_r11 rc=0 sec=711 done L4_hx0.5_J1_Phi+_D8/eta4_r0011.npz: wall 707.8s (forward 19.4, N 115.7, R 124.3, E 448.2), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:59:21Z end of this pass: 159 results on disk
+2026-12-14T23:59:21Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.koESIC, 1 at a time, host scqi-node08
+2026-12-14T23:59:25Z L4_Phi+_eta2_r11 rc=0 sec=704 done L4_hx0.5_J1_Phi+_D8/eta2_r0011.npz: wall 700.5s (forward 19.7, N 117.9, R 126.1, E 436.7), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-14T23:59:25Z end of this pass: 160 results on disk
+2026-12-14T23:59:47Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.afOeQd, 1 at a time, host scqi-node08
+2026-12-15T00:00:53Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.TQvZTB, 1 at a time, host scqi-node08
+2026-12-15T00:03:34Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.FwFBoD, 1 at a time, host scqi-node08
+2026-12-15T00:04:22Z L4_Phi+_eta16_r12 rc=0 sec=706 done L4_hx0.5_J1_Phi+_D8/eta16_r0012.npz: wall 702.7s (forward 19.9, N 114.5, R 122.6, E 445.6), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T00:04:22Z end of this pass: 161 results on disk
+2026-12-15T00:04:42Z L4_Phi+_eta8_r12 rc=0 sec=691 done L4_hx0.5_J1_Phi+_D8/eta8_r0012.npz: wall 687.9s (forward 19.0, N 114.0, R 121.2, E 433.6), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T00:04:42Z end of this pass: 162 results on disk
+2026-12-15T00:04:42Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.mLjuQs, 1 at a time, host scqi-node08
+2026-12-15T00:05:09Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.h1jwOB, 1 at a time, host scqi-node08
+2026-12-15T00:05:17Z L4_Phi+_eta4_r12 rc=0 sec=694 done L4_hx0.5_J1_Phi+_D8/eta4_r0012.npz: wall 690.9s (forward 19.3, N 113.4, R 122.1, E 436.0), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T00:05:17Z end of this pass: 163 results on disk
+2026-12-15T00:05:35Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.Nenkzt, 1 at a time, host scqi-node08
+2026-12-15T00:05:44Z L4_Phi+_eta2_r12 rc=0 sec=673 done L4_hx0.5_J1_Phi+_D8/eta2_r0012.npz: wall 669.6s (forward 19.0, N 108.6, R 115.8, E 426.0), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T00:05:44Z end of this pass: 164 results on disk
+2026-12-15T00:05:52Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.4I5zfA, 1 at a time, host scqi-node08
+2026-12-15T00:08:35Z L4_Phi+_eta1_r12 rc=0 sec=691 done L4_hx0.5_J1_Phi+_D8/eta1_r0012.npz: wall 687.9s (forward 19.8, N 109.9, R 118.9, E 439.1), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T00:08:35Z end of this pass: 165 results on disk
+2026-12-15T00:08:36Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.moJYUa, 1 at a time, host scqi-node08
+2026-12-15T00:09:43Z L4_Phi+_eta16_r13 rc=0 sec=691 done L4_hx0.5_J1_Phi+_D8/eta16_r0013.npz: wall 686.7s (forward 19.9, N 108.4, R 116.5, E 441.8), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T00:09:43Z end of this pass: 166 results on disk
+2026-12-15T00:09:56Z L4_Phi+_eta4_r13 rc=0 sec=676 done L4_hx0.5_J1_Phi+_D8/eta4_r0013.npz: wall 673.1s (forward 19.0, N 112.4, R 120.7, E 421.0), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T00:09:56Z end of this pass: 167 results on disk
+2026-12-15T00:09:56Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.tTsKX8, 1 at a time, host scqi-node08
+2026-12-15T00:10:10Z L4_Phi+_eta8_r13 rc=0 sec=707 done L4_hx0.5_J1_Phi+_D8/eta8_r0013.npz: wall 704.1s (forward 19.9, N 117.7, R 126.0, E 440.4), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T00:10:10Z end of this pass: 168 results on disk
+2026-12-15T00:10:15Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.JccuV1, 1 at a time, host scqi-node08
+2026-12-15T00:10:32Z L4_Phi+_eta1_r13 rc=0 sec=671 done L4_hx0.5_J1_Phi+_D8/eta1_r0013.npz: wall 667.4s (forward 19.1, N 108.7, R 116.8, E 422.6), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T00:10:32Z end of this pass: 169 results on disk
+2026-12-15T00:10:46Z L4_Phi+_eta2_r13 rc=0 sec=704 done L4_hx0.5_J1_Phi+_D8/eta2_r0013.npz: wall 700.7s (forward 20.5, N 114.5, R 122.5, E 443.0), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T00:10:46Z end of this pass: 170 results on disk
+2026-12-15T00:10:46Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.lEaKfJ, 1 at a time, host scqi-node08
+2026-12-15T00:10:49Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.GPTKpM, 1 at a time, host scqi-node08
+2026-12-15T00:10:52Z L4_Phi+_eta16_r14 rc=0 sec=665 done L4_hx0.5_J1_Phi+_D8/eta16_r0014.npz: wall 662.0s (forward 19.0, N 107.5, R 116.1, E 419.3), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T00:10:52Z end of this pass: 171 results on disk
+2026-12-15T00:10:53Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.kkolbq, 1 at a time, host scqi-node08
+2026-12-15T00:11:51Z L4_Phi+_eta8_r14 rc=0 sec=658 done L4_hx0.5_J1_Phi+_D8/eta8_r0014.npz: wall 655.4s (forward 19.1, N 104.7, R 112.2, E 419.4), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T00:11:51Z end of this pass: 172 results on disk
+2026-12-15T00:11:52Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.dWRON5, 1 at a time, host scqi-node08
+2026-12-15T00:15:07Z L4_Phi+_eta4_r14 rc=0 sec=693 done L4_hx0.5_J1_Phi+_D8/eta4_r0014.npz: wall 689.3s (forward 19.6, N 110.0, R 117.4, E 442.2), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T00:15:07Z end of this pass: 173 results on disk
+2026-12-15T00:15:27Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.8YHMSU, 1 at a time, host scqi-node08
+2026-12-15T00:15:57Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.leAJrl, 1 at a time, host scqi-node08
+2026-12-15T00:16:09Z L4_Phi+_eta2_r14 rc=0 sec=687 done L4_hx0.5_J1_Phi+_D8/eta2_r0014.npz: wall 683.2s (forward 19.8, N 111.0, R 118.7, E 433.5), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T00:16:09Z end of this pass: 174 results on disk
+2026-12-15T00:16:10Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.qByl16, 1 at a time, host scqi-node08
+2026-12-15T00:16:43Z L4_Phi+_eta1_r14 rc=0 sec=694 done L4_hx0.5_J1_Phi+_D8/eta1_r0014.npz: wall 690.8s (forward 20.3, N 110.6, R 119.1, E 440.6), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T00:16:43Z end of this pass: 175 results on disk
+2026-12-15T00:16:44Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.EqYioV, 1 at a time, host scqi-node08
+2026-12-15T00:16:57Z L4_Phi+_eta16_r15 rc=0 sec=682 done L4_hx0.5_J1_Phi+_D8/eta16_r0015.npz: wall 678.5s (forward 18.8, N 113.3, R 117.7, E 428.5), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T00:16:57Z end of this pass: 176 results on disk
+2026-12-15T00:17:04Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.7rbaJO, 1 at a time, host scqi-node08
+2026-12-15T00:17:32Z L4_Phi+_eta8_r15 rc=0 sec=700 done L4_hx0.5_J1_Phi+_D8/eta8_r0015.npz: wall 696.8s (forward 19.8, N 115.4, R 123.2, E 438.3), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T00:17:32Z end of this pass: 177 results on disk
+2026-12-15T00:19:07Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.xpL7t5, 1 at a time, host scqi-node08
+2026-12-15T00:20:14Z L4_Phi+_eta4_r15 rc=0 sec=698 done L4_hx0.5_J1_Phi+_D8/eta4_r0015.npz: wall 695.3s (forward 19.3, N 113.2, R 121.4, E 441.2), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T00:20:14Z end of this pass: 178 results on disk
+2026-12-15T00:21:00Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.D3VRbf, 1 at a time, host scqi-node08
+2026-12-15T00:21:05Z L4_Phi+_eta2_r15 rc=0 sec=669 done L4_hx0.5_J1_Phi+_D8/eta2_r0015.npz: wall 664.6s (forward 18.8, N 109.4, R 117.5, E 418.8), steps 409 + 5763, max bond 8, undefined loop states 10, BP unconverged 0
+2026-12-15T00:21:05Z end of this pass: 179 results on disk
+2026-12-15T00:21:07Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.hZOcNJ, 1 at a time, host scqi-node08
+2026-12-15T00:21:28Z L4_Phi+_eta1_r15 rc=0 sec=673 done L4_hx0.5_J1_Phi+_D8/eta1_r0015.npz: wall 669.2s (forward 19.5, N 109.4, R 117.2, E 422.9), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T00:21:28Z end of this pass: 180 results on disk
+2026-12-15T00:21:37Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.41G86V, 1 at a time, host scqi-node08
+2026-12-15T00:21:57Z L4_Phi+_eta16_r16 rc=0 sec=671 done L4_hx0.5_J1_Phi+_D8/eta16_r0016.npz: wall 667.4s (forward 19.2, N 110.9, R 118.8, E 418.5), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T00:21:57Z end of this pass: 181 results on disk
+2026-12-15T00:22:16Z L4_Phi+_eta4_r16 rc=0 sec=683 done L4_hx0.5_J1_Phi+_D8/eta4_r0016.npz: wall 680.2s (forward 19.2, N 113.5, R 122.2, E 425.2), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T00:22:16Z end of this pass: 182 results on disk
+2026-12-15T00:22:16Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.aVIGSP, 1 at a time, host scqi-node08
+2026-12-15T00:22:51Z L4_Phi+_eta8_r16 rc=0 sec=722 done L4_hx0.5_J1_Phi+_D8/eta8_r0016.npz: wall 718.7s (forward 19.8, N 116.6, R 125.8, E 456.4), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T00:22:51Z end of this pass: 183 results on disk
+2026-12-15T00:23:00Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.Sgvmcf, 1 at a time, host scqi-node08
+2026-12-15T00:23:44Z L4_Phi+_eta2_r16 rc=0 sec=712 done L4_hx0.5_J1_Phi+_D8/eta2_r0016.npz: wall 708.9s (forward 20.5, N 112.8, R 121.3, E 454.2), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T00:23:44Z end of this pass: 184 results on disk
+2026-12-15T00:23:44Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.LXNZJh, 1 at a time, host scqi-node08
+2026-12-15T00:25:40Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.XlOIPa, 1 at a time, host scqi-node08
+2026-12-15T00:27:07Z L4_Phi+_eta16_r17 rc=0 sec=670 done L4_hx0.5_J1_Phi+_D8/eta16_r0017.npz: wall 666.7s (forward 18.7, N 108.2, R 114.3, E 425.4), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T00:27:07Z end of this pass: 185 results on disk
+2026-12-15T00:27:08Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.Tz5NoC, 1 at a time, host scqi-node08
+2026-12-15T00:27:12Z L4_Phi+_eta1_r16 rc=0 sec=705 done L4_hx0.5_J1_Phi+_D8/eta1_r0016.npz: wall 701.9s (forward 20.7, N 111.9, R 121.2, E 447.9), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T00:27:12Z end of this pass: 186 results on disk
+2026-12-15T00:28:06Z L4_Phi+_eta8_r17 rc=0 sec=716 done L4_hx0.5_J1_Phi+_D8/eta8_r0017.npz: wall 713.5s (forward 20.6, N 117.5, R 125.6, E 449.7), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T00:28:06Z end of this pass: 187 results on disk
+2026-12-15T00:28:07Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.nybfD2, 1 at a time, host scqi-node08
+2026-12-15T00:28:25Z L4_Phi+_eta4_r17 rc=0 sec=701 done L4_hx0.5_J1_Phi+_D8/eta4_r0017.npz: wall 698.0s (forward 20.2, N 117.4, R 125.6, E 434.8), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T00:28:25Z end of this pass: 188 results on disk
+2026-12-15T00:28:39Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.qsPZe6, 1 at a time, host scqi-node08
+2026-12-15T00:28:44Z L4_Phi+_eta2_r17 rc=0 sec=700 done L4_hx0.5_J1_Phi+_D8/eta2_r0017.npz: wall 696.4s (forward 19.3, N 113.5, R 122.1, E 441.4), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T00:28:44Z end of this pass: 189 results on disk
+2026-12-15T00:28:44Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.aQO3HQ, 1 at a time, host scqi-node08
+2026-12-15T00:29:13Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.Qqy7xp, 1 at a time, host scqi-node08
+2026-12-15T00:30:44Z L4_Phi+_eta1_r17 rc=0 sec=697 done L4_hx0.5_J1_Phi+_D8/eta1_r0017.npz: wall 693.2s (forward 20.3, N 109.9, R 118.3, E 444.6), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T00:30:44Z end of this pass: 190 results on disk
+2026-12-15T00:31:07Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.EItQTR, 1 at a time, host scqi-node08
+2026-12-15T00:32:10Z L4_Phi+_eta16_r18 rc=0 sec=670 done L4_hx0.5_J1_Phi+_D8/eta16_r0018.npz: wall 666.6s (forward 18.1, N 112.0, R 117.0, E 419.4), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T00:32:10Z end of this pass: 191 results on disk
+2026-12-15T00:33:03Z L4_Phi+_eta4_r18 rc=0 sec=686 done L4_hx0.5_J1_Phi+_D8/eta4_r0018.npz: wall 682.2s (forward 18.7, N 111.7, R 120.9, E 430.8), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T00:33:03Z end of this pass: 192 results on disk
+2026-12-15T00:33:03Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.OJm3rq, 1 at a time, host scqi-node08
+2026-12-15T00:33:32Z L4_Phi+_eta8_r18 rc=0 sec=745 done L4_hx0.5_J1_Phi+_D8/eta8_r0018.npz: wall 741.6s (forward 21.5, N 120.7, R 129.5, E 469.8), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T00:33:32Z end of this pass: 193 results on disk
+2026-12-15T00:33:33Z L4_Phi+_eta2_r18 rc=0 sec=677 done L4_hx0.5_J1_Phi+_D8/eta2_r0018.npz: wall 673.6s (forward 18.5, N 112.6, R 121.1, E 421.2), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T00:33:33Z end of this pass: 194 results on disk
+2026-12-15T00:33:34Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.4ZRXP6, 1 at a time, host scqi-node08
+2026-12-15T00:34:07Z L4_Phi+_eta1_r18 rc=0 sec=667 done L4_hx0.5_J1_Phi+_D8/eta1_r0018.npz: wall 663.8s (forward 18.6, N 109.9, R 117.3, E 417.8), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T00:34:07Z end of this pass: 195 results on disk
+2026-12-15T00:34:07Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.7iqjTJ, 1 at a time, host scqi-node08
+2026-12-15T00:34:45Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.wvZJIT, 1 at a time, host scqi-node08
+2026-12-15T00:34:50Z L4_Phi+_eta16_r19 rc=0 sec=666 done L4_hx0.5_J1_Phi+_D8/eta16_r0019.npz: wall 663.2s (forward 18.4, N 110.5, R 118.9, E 415.3), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T00:34:50Z end of this pass: 196 results on disk
+2026-12-15T00:35:01Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.2T8b2N, 1 at a time, host scqi-node08
+2026-12-15T00:36:41Z L4_Phi+_eta8_r19 rc=0 sec=661 done L4_hx0.5_J1_Phi+_D8/eta8_r0019.npz: wall 658.5s (forward 18.4, N 109.8, R 118.0, E 412.1), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T00:36:41Z end of this pass: 197 results on disk
+2026-12-15T00:36:42Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.1DOzoI, 1 at a time, host scqi-node08
+2026-12-15T00:38:31Z L4_Phi+_eta4_r19 rc=0 sec=683 done L4_hx0.5_J1_Phi+_D8/eta4_r0019.npz: wall 680.3s (forward 19.3, N 115.8, R 124.4, E 420.7), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T00:38:31Z end of this pass: 198 results on disk
+2026-12-15T00:38:31Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.Q2JCjY, 1 at a time, host scqi-node08
+2026-12-15T00:39:43Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.eGCWAR, 1 at a time, host scqi-node08
+2026-12-15T00:39:47Z L4_Phi+_eta16_r20 rc=0 sec=663 done L4_hx0.5_J1_Phi+_D8/eta16_r0020.npz: wall 660.1s (forward 18.5, N 110.5, R 116.8, E 414.1), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T00:39:47Z end of this pass: 199 results on disk
+2026-12-15T00:39:49Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.Sbf4AH, 1 at a time, host scqi-node08
+2026-12-15T00:40:30Z L4_Phi+_eta2_r19 rc=0 sec=743 done L4_hx0.5_J1_Phi+_D8/eta2_r0019.npz: wall 739.9s (forward 20.7, N 120.5, R 128.7, E 469.8), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T00:40:30Z end of this pass: 200 results on disk
+2026-12-15T00:40:36Z L4_Phi+_eta1_r19 rc=0 sec=717 done L4_hx0.5_J1_Phi+_D8/eta1_r0019.npz: wall 714.2s (forward 20.7, N 112.8, R 121.2, E 459.4), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T00:40:36Z end of this pass: 201 results on disk
+2026-12-15T00:40:37Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.IKDQVD, 1 at a time, host scqi-node08
+2026-12-15T00:40:43Z L4_Phi+_eta8_r20 rc=0 sec=690 done L4_hx0.5_J1_Phi+_D8/eta8_r0020.npz: wall 686.5s (forward 19.5, N 111.8, R 120.1, E 435.0), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T00:40:43Z end of this pass: 202 results on disk
+2026-12-15T00:41:05Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.sxpyNX, 1 at a time, host scqi-node08
+2026-12-15T00:41:59Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.YEbfnM, 1 at a time, host scqi-node08
+2026-12-15T00:42:24Z L4_Phi+_eta4_r20 rc=0 sec=677 done L4_hx0.5_J1_Phi+_D8/eta4_r0020.npz: wall 673.9s (forward 18.6, N 110.1, R 118.0, E 427.1), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T00:42:24Z end of this pass: 203 results on disk
+2026-12-15T00:43:38Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.XkJOFP, 1 at a time, host scqi-node08
+2026-12-15T00:44:07Z L4_Phi+_eta2_r20 rc=0 sec=664 done L4_hx0.5_J1_Phi+_D8/eta2_r0020.npz: wall 661.1s (forward 18.7, N 107.1, R 115.4, E 419.8), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T00:44:07Z end of this pass: 204 results on disk
+2026-12-15T00:44:30Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.PsrloC, 1 at a time, host scqi-node08
+2026-12-15T00:45:16Z L4_Phi+_eta1_r20 rc=0 sec=702 done L4_hx0.5_J1_Phi+_D8/eta1_r0020.npz: wall 699.3s (forward 19.9, N 113.5, R 120.3, E 445.5), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T00:45:16Z end of this pass: 205 results on disk
+2026-12-15T00:45:16Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.uLrw4v, 1 at a time, host scqi-node08
+2026-12-15T00:46:07Z L4_Phi+_eta16_r21 rc=0 sec=720 done L4_hx0.5_J1_Phi+_D8/eta16_r0021.npz: wall 715.8s (forward 20.0, N 115.1, R 123.1, E 457.5), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T00:46:07Z end of this pass: 206 results on disk
+2026-12-15T00:46:11Z L4_Phi+_eta8_r21 rc=0 sec=686 done L4_hx0.5_J1_Phi+_D8/eta8_r0021.npz: wall 682.4s (forward 19.1, N 111.9, R 121.1, E 430.2), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T00:46:11Z end of this pass: 207 results on disk
+2026-12-15T00:46:11Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.19tNwl, 1 at a time, host scqi-node08
+2026-12-15T00:46:26Z L4_Phi+_eta4_r21 rc=0 sec=685 done L4_hx0.5_J1_Phi+_D8/eta4_r0021.npz: wall 682.4s (forward 18.9, N 113.7, R 121.3, E 428.4), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T00:46:26Z end of this pass: 208 results on disk
+2026-12-15T00:47:08Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.M2cwZJ, 1 at a time, host scqi-node08
+2026-12-15T00:47:41Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.N4eIS1, 1 at a time, host scqi-node08
+2026-12-15T00:47:51Z L4_Phi+_eta2_r21 rc=0 sec=669 done L4_hx0.5_J1_Phi+_D8/eta2_r0021.npz: wall 665.8s (forward 19.1, N 106.9, R 116.0, E 423.7), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T00:47:51Z end of this pass: 209 results on disk
+2026-12-15T00:48:39Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.Ygh1g9, 1 at a time, host scqi-node08
+2026-12-15T00:50:11Z L4_Phi+_eta1_r21 rc=0 sec=700 done L4_hx0.5_J1_Phi+_D8/eta1_r0021.npz: wall 695.8s (forward 20.0, N 111.4, R 120.4, E 444.0), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T00:50:11Z end of this pass: 210 results on disk
+2026-12-15T00:50:58Z L4_Phi+_eta16_r22 rc=0 sec=675 done L4_hx0.5_J1_Phi+_D8/eta16_r0022.npz: wall 672.1s (forward 19.1, N 110.6, R 118.9, E 423.4), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T00:50:58Z end of this pass: 211 results on disk
+2026-12-15T00:50:59Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.0ugp0U, 1 at a time, host scqi-node08
+2026-12-15T00:51:13Z L4_Phi+_eta8_r22 rc=0 sec=684 done L4_hx0.5_J1_Phi+_D8/eta8_r0022.npz: wall 680.9s (forward 19.8, N 107.6, R 116.0, E 437.3), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T00:51:13Z end of this pass: 212 results on disk
+2026-12-15T00:51:14Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.uyjKEW, 1 at a time, host scqi-node08
+2026-12-15T00:51:38Z L4_Phi+_eta4_r22 rc=0 sec=661 done L4_hx0.5_J1_Phi+_D8/eta4_r0022.npz: wall 658.4s (forward 19.1, N 105.3, R 114.4, E 419.4), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T00:51:38Z end of this pass: 213 results on disk
+2026-12-15T00:51:41Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.c6jG7e, 1 at a time, host scqi-node08
+2026-12-15T00:52:50Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.Gg67TQ, 1 at a time, host scqi-node08
+2026-12-15T00:53:03Z L4_Phi+_eta2_r22 rc=0 sec=718 done L4_hx0.5_J1_Phi+_D8/eta2_r0022.npz: wall 714.8s (forward 19.9, N 117.3, R 126.1, E 451.4), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T00:53:03Z end of this pass: 214 results on disk
+2026-12-15T00:53:04Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.89lmPx, 1 at a time, host scqi-node08
+2026-12-15T00:53:07Z L4_Phi+_eta1_r22 rc=0 sec=668 done L4_hx0.5_J1_Phi+_D8/eta1_r0022.npz: wall 664.9s (forward 18.8, N 106.6, R 114.1, E 425.2), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T00:53:07Z end of this pass: 215 results on disk
+2026-12-15T00:53:54Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.t3Y8zS, 1 at a time, host scqi-node08
+2026-12-15T00:54:59Z L4_Phi+_eta16_r23 rc=0 sec=681 done L4_hx0.5_J1_Phi+_D8/eta16_r0023.npz: wall 678.1s (forward 19.1, N 116.8, R 119.1, E 422.9), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T00:54:59Z end of this pass: 216 results on disk
+2026-12-15T00:56:19Z L4_Phi+_eta8_r23 rc=0 sec=709 done L4_hx0.5_J1_Phi+_D8/eta8_r0023.npz: wall 705.9s (forward 20.0, N 116.3, R 124.0, E 445.5), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T00:56:19Z end of this pass: 217 results on disk
+2026-12-15T00:56:20Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.5NRhkJ, 1 at a time, host scqi-node08
+2026-12-15T00:57:05Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.1KP33W, 1 at a time, host scqi-node08
+2026-12-15T00:57:08Z L4_Phi+_eta4_r23 rc=0 sec=712 done L4_hx0.5_J1_Phi+_D8/eta4_r0023.npz: wall 708.3s (forward 20.1, N 116.9, R 125.8, E 445.3), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T00:57:08Z end of this pass: 218 results on disk
+2026-12-15T00:57:26Z L4_Phi+_eta2_r23 rc=0 sec=675 done L4_hx0.5_J1_Phi+_D8/eta2_r0023.npz: wall 671.4s (forward 19.6, N 109.6, R 118.1, E 424.0), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T00:57:26Z end of this pass: 219 results on disk
+2026-12-15T00:57:27Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.BFWaSI, 1 at a time, host scqi-node08
+2026-12-15T00:57:52Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.mSot8n, 1 at a time, host scqi-node08
+2026-12-15T00:58:24Z L4_Phi+_eta1_r23 rc=0 sec=676 done L4_hx0.5_J1_Phi+_D8/eta1_r0023.npz: wall 672.8s (forward 19.1, N 108.8, R 116.8, E 428.0), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T00:58:24Z end of this pass: 220 results on disk
+2026-12-15T00:58:24Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.73QWeH, 1 at a time, host scqi-node08
+2026-12-15T00:59:07Z L4_Phi+_eta16_r24 rc=0 sec=686 done L4_hx0.5_J1_Phi+_D8/eta16_r0024.npz: wall 682.5s (forward 19.4, N 111.2, R 119.7, E 432.1), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T00:59:07Z end of this pass: 221 results on disk
+2026-12-15T01:00:19Z L4_Phi+_eta8_r24 rc=0 sec=700 done L4_hx0.5_J1_Phi+_D8/eta8_r0024.npz: wall 696.0s (forward 19.8, N 112.5, R 122.2, E 441.4), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T01:00:19Z end of this pass: 222 results on disk
+2026-12-15T01:00:20Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.a0xxxP, 1 at a time, host scqi-node08
+2026-12-15T01:01:10Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.cjvwnx, 1 at a time, host scqi-node08
+2026-12-15T01:02:28Z L4_Phi+_eta4_r24 rc=0 sec=689 done L4_hx0.5_J1_Phi+_D8/eta4_r0024.npz: wall 685.5s (forward 19.5, N 112.1, R 120.4, E 433.3), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T01:02:28Z end of this pass: 223 results on disk
+2026-12-15T01:02:35Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.SqoxUm, 1 at a time, host scqi-node08
+2026-12-15T01:02:53Z L4_Phi+_eta1_r24 rc=0 sec=672 done L4_hx0.5_J1_Phi+_D8/eta1_r0024.npz: wall 669.0s (forward 19.4, N 108.0, R 116.3, E 425.2), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T01:02:53Z end of this pass: 224 results on disk
+2026-12-15T01:02:54Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.QReP5s, 1 at a time, host scqi-node08
+2026-12-15T01:03:02Z L4_Phi+_eta2_r24 rc=0 sec=708 done L4_hx0.5_J1_Phi+_D8/eta2_r0024.npz: wall 705.2s (forward 19.2, N 116.0, R 123.9, E 446.0), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T01:03:02Z end of this pass: 225 results on disk
+2026-12-15T01:03:03Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.zXuE0Q, 1 at a time, host scqi-node08
+2026-12-15T01:04:16Z L4_Phi+_eta16_r25 rc=0 sec=686 done L4_hx0.5_J1_Phi+_D8/eta16_r0025.npz: wall 682.9s (forward 19.3, N 110.8, R 120.1, E 432.6), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T01:04:16Z end of this pass: 226 results on disk
+2026-12-15T01:04:35Z L4_Phi+_eta8_r25 rc=0 sec=691 done L4_hx0.5_J1_Phi+_D8/eta8_r0025.npz: wall 688.0s (forward 19.4, N 111.9, R 119.9, E 436.6), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T01:04:35Z end of this pass: 227 results on disk
+2026-12-15T01:04:35Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.CA8NFd, 1 at a time, host scqi-node08
+2026-12-15T01:05:33Z L4_Phi+_eta4_r25 rc=0 sec=699 done L4_hx0.5_J1_Phi+_D8/eta4_r0025.npz: wall 694.7s (forward 19.4, N 115.2, R 123.4, E 436.5), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T01:05:33Z end of this pass: 228 results on disk
+2026-12-15T01:05:33Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.uxC6zv, 1 at a time, host scqi-node08
+2026-12-15T01:06:39Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.r9nXUg, 1 at a time, host scqi-node08
+2026-12-15T01:07:44Z L4_Phi+_eta2_r25 rc=0 sec=684 done L4_hx0.5_J1_Phi+_D8/eta2_r0025.npz: wall 681.1s (forward 19.4, N 111.5, R 118.8, E 431.3), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T01:07:45Z end of this pass: 229 results on disk
+2026-12-15T01:07:47Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.xqZbVE, 1 at a time, host scqi-node08
+2026-12-15T01:08:31Z L4_Phi+_eta1_r25 rc=0 sec=686 done L4_hx0.5_J1_Phi+_D8/eta1_r0025.npz: wall 682.5s (forward 19.4, N 111.7, R 118.8, E 432.5), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T01:08:31Z end of this pass: 230 results on disk
+2026-12-15T01:08:31Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.qlCnMX, 1 at a time, host scqi-node08
+2026-12-15T01:08:58Z L4_Phi+_eta16_r26 rc=0 sec=691 done L4_hx0.5_J1_Phi+_D8/eta16_r0026.npz: wall 687.9s (forward 19.2, N 112.6, R 119.3, E 436.7), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T01:08:58Z end of this pass: 231 results on disk
+2026-12-15T01:09:22Z L4_Phi+_eta8_r26 rc=0 sec=690 done L4_hx0.5_J1_Phi+_D8/eta8_r0026.npz: wall 686.1s (forward 18.9, N 112.2, R 120.0, E 434.8), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T01:09:22Z end of this pass: 232 results on disk
+2026-12-15T01:09:22Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.CDW3wR, 1 at a time, host scqi-node08
+2026-12-15T01:10:01Z L4_Phi+_eta4_r26 rc=0 sec=697 done L4_hx0.5_J1_Phi+_D8/eta4_r0026.npz: wall 694.2s (forward 19.3, N 112.8, R 121.3, E 440.8), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T01:10:01Z end of this pass: 233 results on disk
+2026-12-15T01:10:07Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.fLMK0d, 1 at a time, host scqi-node08
+2026-12-15T01:10:47Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.drb1ZH, 1 at a time, host scqi-node08
+2026-12-15T01:11:50Z L4_Phi+_eta2_r26 rc=0 sec=690 done L4_hx0.5_J1_Phi+_D8/eta2_r0026.npz: wall 687.1s (forward 19.7, N 112.3, R 119.1, E 435.8), steps 409 + 5763, max bond 8, undefined loop states 1, BP unconverged 0
+2026-12-15T01:11:50Z end of this pass: 234 results on disk
+2026-12-15T01:12:19Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.C9AcGQ, 1 at a time, host scqi-node08
+2026-12-15T01:12:44Z L4_Phi+_eta1_r26 rc=0 sec=694 done L4_hx0.5_J1_Phi+_D8/eta1_r0026.npz: wall 690.9s (forward 19.8, N 112.9, R 120.8, E 437.3), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T01:12:44Z end of this pass: 235 results on disk
+2026-12-15T01:12:48Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.Ba5mqO, 1 at a time, host scqi-node08
+2026-12-15T01:13:41Z L4_Phi+_eta16_r27 rc=0 sec=666 done L4_hx0.5_J1_Phi+_D8/eta16_r0027.npz: wall 662.1s (forward 18.8, N 106.2, R 115.3, E 421.7), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T01:13:41Z end of this pass: 236 results on disk
+2026-12-15T01:14:14Z L4_Phi+_eta8_r27 rc=0 sec=680 done L4_hx0.5_J1_Phi+_D8/eta8_r0027.npz: wall 677.5s (forward 19.1, N 112.7, R 120.7, E 424.9), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T01:14:14Z end of this pass: 237 results on disk
+2026-12-15T01:14:15Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.mrAyKp, 1 at a time, host scqi-node08
+2026-12-15T01:15:00Z L4_Phi+_eta4_r27 rc=0 sec=717 done L4_hx0.5_J1_Phi+_D8/eta4_r0027.npz: wall 714.4s (forward 19.7, N 117.3, R 125.3, E 452.0), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T01:15:00Z end of this pass: 238 results on disk
+2026-12-15T01:15:02Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.LdvfY5, 1 at a time, host scqi-node08
+2026-12-15T01:15:49Z L4_Phi+_eta2_r27 rc=0 sec=674 done L4_hx0.5_J1_Phi+_D8/eta2_r0027.npz: wall 670.7s (forward 19.3, N 109.8, R 118.5, E 422.9), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T01:15:49Z end of this pass: 239 results on disk
+2026-12-15T01:15:49Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.1uVjkI, 1 at a time, host scqi-node08
+2026-12-15T01:16:10Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.lqWx6Q, 1 at a time, host scqi-node08
+2026-12-15T01:17:06Z L4_Phi+_eta1_r27 rc=0 sec=693 done L4_hx0.5_J1_Phi+_D8/eta1_r0027.npz: wall 690.4s (forward 19.5, N 110.0, R 117.8, E 443.0), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T01:17:06Z end of this pass: 240 results on disk
+2026-12-15T01:17:48Z L4_Phi+_eta16_r28 rc=0 sec=669 done L4_hx0.5_J1_Phi+_D8/eta16_r0028.npz: wall 665.7s (forward 19.1, N 108.3, R 112.5, E 425.7), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T01:17:48Z end of this pass: 241 results on disk
+2026-12-15T01:17:48Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.pvjtle, 1 at a time, host scqi-node08
+2026-12-15T01:19:12Z L4_Phi+_eta8_r28 rc=0 sec=685 done L4_hx0.5_J1_Phi+_D8/eta8_r0028.npz: wall 681.0s (forward 19.1, N 112.3, R 119.9, E 429.6), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T01:19:12Z end of this pass: 242 results on disk
+2026-12-15T01:19:12Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.xHMZ7M, 1 at a time, host scqi-node08
+2026-12-15T01:20:16Z L4_Phi+_eta4_r28 rc=0 sec=705 done L4_hx0.5_J1_Phi+_D8/eta4_r0028.npz: wall 701.5s (forward 19.6, N 116.7, R 124.4, E 440.6), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T01:20:16Z end of this pass: 243 results on disk
+2026-12-15T01:20:16Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.tx5QBe, 1 at a time, host scqi-node08
+2026-12-15T01:20:30Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.twMlJG, 1 at a time, host scqi-node08
+2026-12-15T01:21:22Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.XQyNfR, 1 at a time, host scqi-node08
+2026-12-15T01:21:23Z L4_Phi+_eta2_r28 rc=0 sec=721 done L4_hx0.5_J1_Phi+_D8/eta2_r0028.npz: wall 717.4s (forward 20.0, N 119.8, R 127.5, E 450.0), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T01:21:23Z end of this pass: 244 results on disk
+2026-12-15T01:21:28Z L4_Phi+_eta1_r28 rc=0 sec=681 done L4_hx0.5_J1_Phi+_D8/eta1_r0028.npz: wall 677.5s (forward 19.2, N 107.6, R 115.5, E 435.1), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T01:21:28Z end of this pass: 245 results on disk
+2026-12-15T01:21:28Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.qQgEO8, 1 at a time, host scqi-node08
+2026-12-15T01:22:20Z L4_Phi+_eta16_r29 rc=0 sec=693 done L4_hx0.5_J1_Phi+_D8/eta16_r0029.npz: wall 689.7s (forward 19.3, N 114.9, R 122.6, E 432.7), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T01:22:20Z end of this pass: 246 results on disk
+2026-12-15T01:24:00Z L4_Phi+_eta8_r29 rc=0 sec=701 done L4_hx0.5_J1_Phi+_D8/eta8_r0029.npz: wall 697.6s (forward 19.7, N 115.3, R 123.9, E 438.5), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T01:24:00Z end of this pass: 247 results on disk
+2026-12-15T01:24:01Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.53XVFH, 1 at a time, host scqi-node08
+2026-12-15T01:24:16Z L4_Phi+_eta4_r29 rc=0 sec=688 done L4_hx0.5_J1_Phi+_D8/eta4_r0029.npz: wall 685.7s (forward 18.9, N 113.0, R 121.2, E 432.5), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T01:24:16Z end of this pass: 248 results on disk
+2026-12-15T01:24:33Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.jdEDSi, 1 at a time, host scqi-node08
+2026-12-15T01:25:16Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.eP2OHp, 1 at a time, host scqi-node08
+2026-12-15T01:25:40Z L4_Phi+_eta2_r29 rc=0 sec=685 done L4_hx0.5_J1_Phi+_D8/eta2_r0029.npz: wall 682.2s (forward 18.7, N 112.2, R 120.5, E 430.7), steps 409 + 5763, max bond 8, undefined loop states 3, BP unconverged 0
+2026-12-15T01:25:40Z end of this pass: 249 results on disk
+2026-12-15T01:26:11Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.Coazgv, 1 at a time, host scqi-node08
+2026-12-15T01:26:41Z L4_Phi+_eta1_r29 rc=0 sec=699 done L4_hx0.5_J1_Phi+_D8/eta1_r0029.npz: wall 696.2s (forward 19.9, N 112.8, R 120.9, E 442.4), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T01:26:41Z end of this pass: 250 results on disk
+2026-12-15T01:26:42Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.dhuQsW, 1 at a time, host scqi-node08
+2026-12-15T01:27:15Z L4_Phi+_eta16_r30 rc=0 sec=686 done L4_hx0.5_J1_Phi+_D8/eta16_r0030.npz: wall 682.4s (forward 19.5, N 110.2, R 119.0, E 433.6), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T01:27:15Z end of this pass: 251 results on disk
+2026-12-15T01:28:01Z L4_Phi+_eta8_r30 rc=0 sec=711 done L4_hx0.5_J1_Phi+_D8/eta8_r0030.npz: wall 708.5s (forward 19.6, N 114.0, R 123.0, E 451.8), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T01:28:01Z end of this pass: 252 results on disk
+2026-12-15T01:28:02Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.oVSCoi, 1 at a time, host scqi-node08
+2026-12-15T01:29:08Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.BSP9bT, 1 at a time, host scqi-node08
+2026-12-15T01:29:14Z L4_Phi+_eta4_r30 rc=0 sec=686 done L4_hx0.5_J1_Phi+_D8/eta4_r0030.npz: wall 682.2s (forward 19.4, N 111.9, R 119.8, E 431.0), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T01:29:14Z end of this pass: 253 results on disk
+2026-12-15T01:29:56Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.Yby5yr, 1 at a time, host scqi-node08
+2026-12-15T01:30:31Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.EjOZsF, 1 at a time, host scqi-node08
+2026-12-15T01:30:43Z L4_Phi+_eta2_r30 rc=0 sec=691 done L4_hx0.5_J1_Phi+_D8/eta2_r0030.npz: wall 687.7s (forward 19.5, N 114.1, R 122.4, E 431.5), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T01:30:43Z end of this pass: 254 results on disk
+2026-12-15T01:31:55Z L4_Phi+_eta1_r30 rc=0 sec=699 done L4_hx0.5_J1_Phi+_D8/eta1_r0030.npz: wall 694.9s (forward 19.0, N 112.6, R 122.6, E 440.6), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T01:31:55Z end of this pass: 255 results on disk
+2026-12-15T01:31:55Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.QOxEa2, 1 at a time, host scqi-node08
+2026-12-15T01:31:58Z L4_Phi+_eta16_r31 rc=0 sec=688 done L4_hx0.5_J1_Phi+_D8/eta16_r0031.npz: wall 684.5s (forward 19.8, N 114.6, R 123.4, E 426.6), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T01:31:58Z end of this pass: 256 results on disk
+2026-12-15T01:32:57Z L4_Phi+_eta8_r31 rc=0 sec=695 done L4_hx0.5_J1_Phi+_D8/eta8_r0031.npz: wall 691.5s (forward 19.0, N 113.1, R 121.6, E 437.7), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T01:32:57Z end of this pass: 257 results on disk
+2026-12-15T01:32:57Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.hm0AUw, 1 at a time, host scqi-node08
+2026-12-15T01:33:07Z L4_Phi+_eta4_r31 rc=0 sec=699 done L4_hx0.5_J1_Phi+_D8/eta4_r0031.npz: wall 695.6s (forward 20.2, N 116.2, R 124.2, E 435.0), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T01:33:07Z end of this pass: 258 results on disk
+2026-12-15T01:34:01Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.iv16gS, 1 at a time, host scqi-node08
+2026-12-15T01:34:29Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.Wr4nwq, 1 at a time, host scqi-node08
+2026-12-15T01:35:54Z L4_Phi+_eta1_r31 rc=0 sec=681 done L4_hx0.5_J1_Phi+_D8/eta1_r0031.npz: wall 677.2s (forward 19.8, N 109.9, R 118.4, E 429.0), steps 409 + 5763, max bond 8, undefined loop states 1, BP unconverged 0
+2026-12-15T01:35:54Z end of this pass: 259 results on disk
+2026-12-15T01:35:54Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.V5Ew7E, 1 at a time, host scqi-node08
+2026-12-15T01:35:59Z L4_Phi+_eta2_r31 rc=0 sec=718 done L4_hx0.5_J1_Phi+_D8/eta2_r0031.npz: wall 715.3s (forward 20.1, N 116.8, R 125.1, E 453.2), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T01:35:59Z end of this pass: 260 results on disk
+2026-12-15T01:36:12Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.j5hhhB, 1 at a time, host scqi-node08
+2026-12-15T01:36:50Z L4_Phi+_eta16_r32 rc=0 sec=694 done L4_hx0.5_J1_Phi+_D8/eta16_r0032.npz: wall 691.2s (forward 18.8, N 119.7, R 123.1, E 429.5), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T01:36:51Z end of this pass: 261 results on disk
+2026-12-15T01:37:32Z L4_Phi+_eta8_r32 rc=0 sec=681 done L4_hx0.5_J1_Phi+_D8/eta8_r0032.npz: wall 677.5s (forward 18.9, N 112.0, R 120.4, E 426.1), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T01:37:32Z end of this pass: 262 results on disk
+2026-12-15T01:37:32Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.Xc7ZxU, 1 at a time, host scqi-node08
+2026-12-15T01:38:07Z L4_Phi+_eta4_r32 rc=0 sec=685 done L4_hx0.5_J1_Phi+_D8/eta4_r0032.npz: wall 682.3s (forward 18.9, N 114.3, R 121.8, E 427.2), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T01:38:07Z end of this pass: 263 results on disk
+2026-12-15T01:38:08Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.TQkUtg, 1 at a time, host scqi-node08
+2026-12-15T01:38:45Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.XJ1aNV, 1 at a time, host scqi-node08
+2026-12-15T01:39:54Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.92cNbr, 1 at a time, host scqi-node08
+2026-12-15T01:39:56Z L4_Phi+_eta2_r32 rc=0 sec=714 done L4_hx0.5_J1_Phi+_D8/eta2_r0032.npz: wall 710.5s (forward 19.9, N 115.6, R 124.0, E 450.8), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T01:39:56Z end of this pass: 264 results on disk
+2026-12-15T01:40:19Z L4_Phi+_eta1_r32 rc=0 sec=671 done L4_hx0.5_J1_Phi+_D8/eta1_r0032.npz: wall 668.0s (forward 18.6, N 109.3, R 117.2, E 422.7), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T01:40:19Z end of this pass: 265 results on disk
+2026-12-15T01:40:19Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.9ptmFo, 1 at a time, host scqi-node08
+2026-12-15T01:41:07Z L4_Phi+_eta16_r33 rc=0 sec=671 done L4_hx0.5_J1_Phi+_D8/eta16_r0033.npz: wall 668.0s (forward 18.6, N 111.0, R 117.1, E 421.1), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T01:41:07Z end of this pass: 266 results on disk
+2026-12-15T01:42:14Z L4_Phi+_eta8_r33 rc=0 sec=703 done L4_hx0.5_J1_Phi+_D8/eta8_r0033.npz: wall 700.5s (forward 20.0, N 114.6, R 122.3, E 443.4), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T01:42:15Z end of this pass: 267 results on disk
+2026-12-15T01:42:15Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.C65Uxb, 1 at a time, host scqi-node08
+2026-12-15T01:43:17Z L4_Phi+_eta4_r33 rc=0 sec=682 done L4_hx0.5_J1_Phi+_D8/eta4_r0033.npz: wall 678.6s (forward 18.7, N 113.9, R 122.0, E 423.9), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T01:43:17Z end of this pass: 268 results on disk
+2026-12-15T01:43:18Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.axMTkp, 1 at a time, host scqi-node08
+2026-12-15T01:43:54Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.Jm4cct, 1 at a time, host scqi-node08
+2026-12-15T01:44:37Z L4_Phi+_eta2_r33 rc=0 sec=700 done L4_hx0.5_J1_Phi+_D8/eta2_r0033.npz: wall 696.1s (forward 20.5, N 109.2, R 118.1, E 448.2), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T01:44:37Z end of this pass: 269 results on disk
+2026-12-15T01:44:37Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.5wBOp4, 1 at a time, host scqi-node08
+2026-12-15T01:45:15Z L4_Phi+_eta1_r33 rc=0 sec=674 done L4_hx0.5_J1_Phi+_D8/eta1_r0033.npz: wall 670.5s (forward 18.9, N 109.1, R 117.4, E 425.1), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T01:45:15Z end of this pass: 270 results on disk
+2026-12-15T01:45:15Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.KQvgoI, 1 at a time, host scqi-node08
+2026-12-15T01:45:55Z L4_Phi+_eta16_r34 rc=0 sec=686 done L4_hx0.5_J1_Phi+_D8/eta16_r0034.npz: wall 683.1s (forward 18.9, N 113.3, R 122.5, E 428.3), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T01:45:55Z end of this pass: 271 results on disk
+2026-12-15T01:47:32Z L4_Phi+_eta8_r34 rc=0 sec=698 done L4_hx0.5_J1_Phi+_D8/eta8_r0034.npz: wall 694.2s (forward 19.7, N 114.1, R 122.2, E 438.1), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T01:47:32Z end of this pass: 272 results on disk
+2026-12-15T01:47:32Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.rixA5z, 1 at a time, host scqi-node08
+2026-12-15T01:47:47Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.IHa9Eb, 1 at a time, host scqi-node08
+2026-12-15T01:47:57Z L4_Phi+_eta4_r34 rc=0 sec=705 done L4_hx0.5_J1_Phi+_D8/eta4_r0034.npz: wall 702.0s (forward 20.0, N 114.6, R 122.9, E 444.3), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T01:47:57Z end of this pass: 273 results on disk
+2026-12-15T01:48:47Z L4_Phi+_eta2_r34 rc=0 sec=675 done L4_hx0.5_J1_Phi+_D8/eta2_r0034.npz: wall 671.6s (forward 19.1, N 110.0, R 118.3, E 424.2), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T01:48:47Z end of this pass: 274 results on disk
+2026-12-15T01:48:48Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.R9scmY, 1 at a time, host scqi-node08
+2026-12-15T01:49:08Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.2vhoMm, 1 at a time, host scqi-node08
+2026-12-15T01:49:26Z L4_Phi+_eta1_r34 rc=0 sec=678 done L4_hx0.5_J1_Phi+_D8/eta1_r0034.npz: wall 675.3s (forward 19.1, N 110.9, R 118.3, E 426.9), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T01:49:26Z end of this pass: 275 results on disk
+2026-12-15T01:50:08Z L4_Phi+_eta16_r35 rc=0 sec=683 done L4_hx0.5_J1_Phi+_D8/eta16_r0035.npz: wall 680.3s (forward 19.0, N 112.4, R 120.5, E 428.3), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T01:50:08Z end of this pass: 276 results on disk
+2026-12-15T01:50:09Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.0g6v1h, 1 at a time, host scqi-node08
+2026-12-15T01:51:24Z L4_Phi+_eta8_r35 rc=0 sec=690 done L4_hx0.5_J1_Phi+_D8/eta8_r0035.npz: wall 685.9s (forward 19.3, N 112.9, R 121.0, E 432.6), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T01:51:24Z end of this pass: 277 results on disk
+2026-12-15T01:51:24Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.xA2HuL, 1 at a time, host scqi-node08
+2026-12-15T01:52:04Z L4_Phi+_eta4_r35 rc=0 sec=705 done L4_hx0.5_J1_Phi+_D8/eta4_r0035.npz: wall 701.4s (forward 20.2, N 115.0, R 123.1, E 443.0), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T01:52:04Z end of this pass: 278 results on disk
+2026-12-15T01:52:28Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.xSLXEl, 1 at a time, host scqi-node08
+2026-12-15T01:53:10Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.AN0Szb, 1 at a time, host scqi-node08
+2026-12-15T01:53:44Z L4_Phi+_eta2_r35 rc=0 sec=689 done L4_hx0.5_J1_Phi+_D8/eta2_r0035.npz: wall 685.7s (forward 19.7, N 110.8, R 116.8, E 438.3), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T01:53:44Z end of this pass: 279 results on disk
+2026-12-15T01:53:45Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.PBZHJx, 1 at a time, host scqi-node08
+2026-12-15T01:54:41Z L4_Phi+_eta1_r35 rc=0 sec=683 done L4_hx0.5_J1_Phi+_D8/eta1_r0035.npz: wall 679.2s (forward 18.9, N 112.2, R 119.3, E 428.7), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T01:54:41Z end of this pass: 280 results on disk
+2026-12-15T01:54:41Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.9B8qYd, 1 at a time, host scqi-node08
+2026-12-15T01:55:10Z L4_Phi+_eta16_r36 rc=0 sec=676 done L4_hx0.5_J1_Phi+_D8/eta16_r0036.npz: wall 673.4s (forward 19.5, N 106.7, R 111.4, E 435.7), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T01:55:10Z end of this pass: 281 results on disk
+2026-12-15T01:56:13Z L4_Phi+_eta8_r36 rc=0 sec=696 done L4_hx0.5_J1_Phi+_D8/eta8_r0036.npz: wall 692.5s (forward 19.5, N 114.7, R 121.9, E 436.3), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T01:56:13Z end of this pass: 282 results on disk
+2026-12-15T01:56:14Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.j199D7, 1 at a time, host scqi-node08
+2026-12-15T01:56:53Z L4_Phi+_eta4_r36 rc=0 sec=698 done L4_hx0.5_J1_Phi+_D8/eta4_r0036.npz: wall 694.9s (forward 19.0, N 114.8, R 124.3, E 436.8), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T01:56:53Z end of this pass: 283 results on disk
+2026-12-15T01:56:53Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.nYwMIn, 1 at a time, host scqi-node08
+2026-12-15T01:57:49Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.TI8LIT, 1 at a time, host scqi-node08
+2026-12-15T01:59:09Z L4_Phi+_eta2_r36 rc=0 sec=696 done L4_hx0.5_J1_Phi+_D8/eta2_r0036.npz: wall 693.0s (forward 19.2, N 114.2, R 122.3, E 437.2), steps 409 + 5763, max bond 8, undefined loop states 3, BP unconverged 0
+2026-12-15T01:59:09Z end of this pass: 284 results on disk
+2026-12-15T01:59:09Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.AyOxwm, 1 at a time, host scqi-node08
+2026-12-15T01:59:14Z L4_Phi+_eta1_r36 rc=0 sec=687 done L4_hx0.5_J1_Phi+_D8/eta1_r0036.npz: wall 684.5s (forward 19.6, N 108.9, R 117.0, E 438.9), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T01:59:14Z end of this pass: 285 results on disk
+2026-12-15T01:59:40Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.N3bX6T, 1 at a time, host scqi-node08
+2026-12-15T02:00:18Z L4_Phi+_eta16_r37 rc=0 sec=690 done L4_hx0.5_J1_Phi+_D8/eta16_r0037.npz: wall 687.2s (forward 19.5, N 113.0, R 121.6, E 433.0), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T02:00:18Z end of this pass: 286 results on disk
+2026-12-15T02:00:39Z L4_Phi+_eta8_r37 rc=0 sec=691 done L4_hx0.5_J1_Phi+_D8/eta8_r0037.npz: wall 688.0s (forward 19.0, N 113.8, R 121.7, E 433.4), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T02:00:39Z end of this pass: 287 results on disk
+2026-12-15T02:00:39Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.reV7mV, 1 at a time, host scqi-node08
+2026-12-15T02:01:49Z L4_Phi+_eta4_r37 rc=0 sec=700 done L4_hx0.5_J1_Phi+_D8/eta4_r0037.npz: wall 696.8s (forward 19.0, N 115.5, R 123.7, E 438.4), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T02:01:49Z end of this pass: 288 results on disk
+2026-12-15T02:01:49Z start: 1 jobs from /home/rpfhfxm3256/2D_disorder_model_TN/out/run1/tmp/job.tON4MJ, 1 at a time, host scqi-node08
+2026-12-15T02:03:06Z L4_Phi+_eta2_r37 rc=0 sec=702 done L4_hx0.5_J1_Phi+_D8/eta2_r0037.npz: wall 698.4s (forward 19.1, N 116.7, R 124.8, E 437.6), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T02:03:06Z end of this pass: 289 results on disk
+2026-12-15T02:03:46Z L4_Phi+_eta1_r37 rc=0 sec=678 done L4_hx0.5_J1_Phi+_D8/eta1_r0037.npz: wall 674.6s (forward 19.3, N 108.0, R 116.0, E 431.2), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T02:03:46Z end of this pass: 290 results on disk
+2026-12-15T02:04:30Z L4_Phi+_eta16_r38 rc=0 sec=680 done L4_hx0.5_J1_Phi+_D8/eta16_r0038.npz: wall 676.4s (forward 18.6, N 108.1, R 115.8, E 433.8), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T02:04:30Z end of this pass: 291 results on disk
+2026-12-15T02:05:05Z L4_Phi+_eta8_r38 rc=0 sec=680 done L4_hx0.5_J1_Phi+_D8/eta8_r0038.npz: wall 677.4s (forward 18.0, N 107.5, R 115.3, E 436.5), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T02:05:05Z end of this pass: 292 results on disk
+2026-12-15T02:05:50Z L4_Phi+_eta4_r38 rc=0 sec=669 done L4_hx0.5_J1_Phi+_D8/eta4_r0038.npz: wall 665.8s (forward 17.3, N 107.4, R 114.9, E 426.1), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T02:05:50Z end of this pass: 293 results on disk
+2026-12-15T02:06:59Z L4_Phi+_eta2_r38 rc=0 sec=645 done L4_hx0.5_J1_Phi+_D8/eta2_r0038.npz: wall 641.7s (forward 17.7, N 99.0, R 107.6, E 417.3), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T02:06:59Z end of this pass: 294 results on disk
+2026-12-15T02:07:30Z L4_Phi+_eta1_r38 rc=0 sec=637 done L4_hx0.5_J1_Phi+_D8/eta1_r0038.npz: wall 633.7s (forward 16.8, N 97.8, R 105.7, E 413.3), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T02:07:30Z end of this pass: 295 results on disk
+2026-12-15T02:08:19Z L4_Phi+_eta16_r39 rc=0 sec=630 done L4_hx0.5_J1_Phi+_D8/eta16_r0039.npz: wall 626.5s (forward 16.5, N 101.8, R 109.3, E 398.7), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T02:08:19Z end of this pass: 296 results on disk
+2026-12-15T02:09:26Z L4_Phi+_eta8_r39 rc=0 sec=617 done L4_hx0.5_J1_Phi+_D8/eta8_r0039.npz: wall 613.0s (forward 15.8, N 100.1, R 107.6, E 389.3), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T02:09:26Z end of this pass: 297 results on disk
+2026-12-15T02:09:50Z L4_Phi+_eta4_r39 rc=0 sec=610 done L4_hx0.5_J1_Phi+_D8/eta4_r0039.npz: wall 607.3s (forward 15.6, N 98.9, R 107.3, E 385.4), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T02:09:50Z end of this pass: 298 results on disk
+2026-12-15T02:09:59Z L4_Phi+_eta2_r39 rc=0 sec=560 done L4_hx0.5_J1_Phi+_D8/eta2_r0039.npz: wall 555.9s (forward 14.8, N 87.1, R 94.6, E 359.3), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T02:09:59Z end of this pass: 299 results on disk
+2026-12-15T02:11:08Z L4_Phi+_eta1_r39 rc=0 sec=559 done L4_hx0.5_J1_Phi+_D8/eta1_r0039.npz: wall 555.6s (forward 14.3, N 87.9, R 95.7, E 357.6), steps 409 + 5763, max bond 8, undefined loop states 0, BP unconverged 0
+2026-12-15T02:11:08Z end of this pass: 300 results on disk

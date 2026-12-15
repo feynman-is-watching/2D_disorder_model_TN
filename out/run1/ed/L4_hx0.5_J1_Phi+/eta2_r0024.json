@@ -1,0 +1,90 @@
+{
+ "L": 4,
+ "N": 16,
+ "J": 1.0,
+ "hx": 0.5,
+ "bell": "Phi+",
+ "hz": 0.0,
+ "eta": 2.0,
+ "bond_W": 0.0,
+ "r": 24,
+ "master_seed": 20261106,
+ "tmax": 10.0,
+ "dt_out": 0.05,
+ "dt_echo": 0.2,
+ "cpmg4": false,
+ "pair": [
+  5,
+  6
+ ],
+ "variants": [
+  [
+   0.0,
+   0.0
+  ],
+  [
+   0.01,
+   0.0
+  ],
+  [
+   -0.01,
+   0.0
+  ],
+  [
+   0.05,
+   0.0
+  ],
+  [
+   -0.05,
+   0.0
+  ],
+  [
+   0.0,
+   0.01
+  ],
+  [
+   0.0,
+   0.05
+  ]
+ ],
+ "m_max": 48,
+ "tol": 1e-11,
+ "krylov": {
+  "steps": 209,
+  "matvecs": 2878,
+  "max_dim": 14,
+  "halvings": 0,
+  "max_err": 9.431841414302845e-12
+ },
+ "krylov_echo": {
+  "steps": 2883,
+  "matvecs": 40362,
+  "max_dim": 14,
+  "halvings": 0,
+  "max_err": 4.64670857662799e-12
+ },
+ "krylov_e4": {
+  "steps": 0,
+  "matvecs": 0,
+  "max_dim": 0,
+  "halvings": 0,
+  "max_err": 0.0
+ },
+ "norm_dev_max": 1.5987211554602254e-14,
+ "seconds_forward": 23.474978558719158,
+ "seconds_echo": 293.983823813498,
+ "seconds_e4": 0.006326831877231598,
+ "wall_seconds": 317.46522157266736,
+ "host": "scqi-node08",
+ "platform": "Linux-5.15.0-190-generic-x86_64-with-glibc2.35",
+ "versions": {
+  "python": "3.12.16",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "quimb": "1.15.0",
+  "cvxpy": "1.9.3",
+  "cupy": null
+ },
+ "git": "6ef4252",
+ "finished_utc": "2026-12-15T00:56:57Z"
+}

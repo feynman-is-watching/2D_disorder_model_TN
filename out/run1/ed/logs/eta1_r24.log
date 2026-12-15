@@ -1,0 +1,24 @@
+done L4_hx0.5_J1_Phi+/eta1_r0024.npz: wall 336.3s (forward 25.5, echo 310.8, four pulses 0.0), krylov steps 3092, max dim 14, halvings 0
+	Command being timed: "/home/rpfhfxm3256/miniforge3/envs/tn-ent/bin/python scripts/run_pulse.py --L 4 --bell Phi+ --eta 1 --r 24 --tmax 10 --out out/run1/ed"
+	User time (seconds): 319.47
+	System time (seconds): 18.54
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 5:38.61
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 219700
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 2907894
+	Voluntary context switches: 2112
+	Involuntary context switches: 561
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 552
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
