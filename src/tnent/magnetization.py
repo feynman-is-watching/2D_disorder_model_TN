@@ -11,6 +11,21 @@ AXES = ("x", "y", "z")
 PAIR_OPERATORS = tuple(np.kron(op, op) for op in measures.PAULIS)
 
 
+# numpy's einsum accepts at most 52 index symbols; for some clusters (seen at t = 0, where most bonds have dimension
+# 1-2) the greedy path produces such a step and fails with UnicodeEncodeError. The result is path-independent up to
+# rounding, so retry with the slower hyper-optimized path, as tnent.peps does for its own readouts.
+_OPTIMIZERS = ("greedy", "auto-hq")
+
+
+def _contract_with_fallback(fn):
+    for opt in _OPTIMIZERS[:-1]:
+        try:
+            return fn(opt)
+        except UnicodeEncodeError:
+            pass
+    return fn(_OPTIMIZERS[-1])
+
+
 @dataclass(frozen=True)
 class RadialTarget:
     distance_squared: int
@@ -62,10 +77,10 @@ def corridor_rdm(bp, lat, anchor, target, sites):
     for site in sites:
         tag = bp.tn.site_tag(lat.coords(site))
         tids.update(bp.tn.tag_map[tag])
-    return bp.partial_trace(
+    return _contract_with_fallback(lambda opt: bp.partial_trace(
         [lat.coords(anchor), lat.coords(target)], tids_region=tids,
-        normalized=True, get="matrix", optimize="greedy",
-    )
+        normalized=True, get="matrix", optimize=opt,
+    ))
 
 
 def corridor_loop_regions(bp, lat, sites, cutoff):
@@ -105,7 +120,8 @@ def corridor_loop_rdm(bp, lat, anchor, target, regions):
 
     def contract(region):
         local = bp.get_cluster_excited(region, partial_trace_map=trace_map, exclude=inner_bonds)
-        contracted = local.contract(output_inds=ket + bra, optimize="greedy")
+        local.squeeze_()  # drop dimension-1 bonds: at t = 0 they push single steps past einsum's 52 symbols
+        contracted = _contract_with_fallback(lambda opt: local.contract(output_inds=ket + bra, optimize=opt))
         return np.asarray(contracted.to_dense(ket, bra))
 
     rho = contract(base)
