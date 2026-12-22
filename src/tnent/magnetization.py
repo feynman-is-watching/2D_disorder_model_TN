@@ -69,11 +69,18 @@ def corridor_rdm(bp, lat, anchor, target, sites):
 
 
 def corridor_loop_regions(bp, lat, sites, cutoff):
-    """Generalized loop regions around the corridor, in lattice coordinates."""
-    return bp.tn.get_local_gloops(
-        where=tuple(lat.coords(site) for site in sites), gloops=cutoff,
-        grow_from="all", allow_dangling=True,
+    """Generalized loop regions around the corridor, in lattice coordinates.
+
+    The first entry is the corridor itself (the BP base region), followed by
+    each distinct loop region once.  quimb 1.15.0 (the pinned version) takes
+    grow_from="alldangle" and lists the base region twice, so it is
+    de-duplicated here; otherwise the base would also be added as a loop.
+    """
+    base = frozenset(lat.coords(site) for site in sites)
+    regions = bp.tn.get_local_gloops(
+        where=tuple(sorted(base)), gloops=cutoff, grow_from="alldangle",
     )
+    return [base] + [r for r in dict.fromkeys(map(frozenset, regions)) if r != base]
 
 
 def corridor_loop_rdm(bp, lat, anchor, target, regions):
@@ -90,6 +97,7 @@ def corridor_loop_rdm(bp, lat, anchor, target, regions):
     site_tids = {coo: tn.tag_map[tn.site_tag(coo)] for coo in set().union(*regions)}
     region_tids = [frozenset().union(*(site_tids[coo] for coo in region)) for region in regions]
     base, *loops = region_tids
+    loops = [r for r in dict.fromkeys(loops) if r != base]  # never count the base region as a loop
     inner_bonds = tn._select_tids(base).inner_inds()
     ket = tuple(tn.site_ind(lat.coords(site)) for site in (anchor, target))
     bra = (rand_uuid(), rand_uuid())
@@ -106,7 +114,7 @@ def corridor_loop_rdm(bp, lat, anchor, target, regions):
         weights = {region: float(np.trace(value).real) for region, value in excitations.items()}
         try:
             factors = process_loop_series_expansion_weights(
-                weights, num_tensors=tn.num_tensors, return_all=True,
+                weights, return_all=True,
             )
         except RuntimeError:
             return np.full((4, 4), np.nan, dtype=complex)
