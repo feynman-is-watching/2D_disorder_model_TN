@@ -17,6 +17,7 @@ import subprocess
 import numpy as np
 
 from analyze_ab_qfi import Accumulator, CONVENTION, G, QFI_TOL, physical, qfi
+from qfi_resample import BOOTSTRAP_DEFAULT, BOOTSTRAP_SEED, COLUMNS as RESAMPLE, resample_columns
 
 TIME_TOL = 1e-8
 PEPS_METHODS = ("loop", "bp", "dense")
@@ -191,7 +192,7 @@ def paired_ed(out, states, times, groups):
                 w.writerow([L,e,m,t,len(pairs),*err])
 
 
-def analyze_runs(inputs, run, out, *, strict=False, commit=None):
+def analyze_runs(inputs, run, out, *, strict=False, commit=None, n_boot=BOOTSTRAP_DEFAULT):
     states,times,configs,setups,initial,sources = collect(inputs,run)
     missing,extra = coverage(sources,run)
     if strict and (missing or extra):
@@ -206,7 +207,8 @@ def analyze_runs(inputs, run, out, *, strict=False, commit=None):
     with (out/"by_realization.csv").open("w",newline="",encoding="utf-8") as f1, \
          (out/"summary.csv").open("w",newline="",encoding="utf-8") as f2:
         samples = writer(f1,"L eta method r t qfi_AB status source")
-        summary = writer(f2,"L eta method t n_total n_valid n_excluded mean_qfi qfi_of_mean_rho gap mean_qfi_sem")
+        summary = writer(f2,"L eta method t n_total n_valid n_excluded mean_qfi qfi_of_mean_rho gap mean_qfi_sem "
+                         + " ".join(RESAMPLE))
         for (L,e,m), rs in sorted(groups.items()):
             ts = times[L]
             acc = Accumulator(len(ts))
@@ -222,14 +224,15 @@ def analyze_runs(inputs, run, out, *, strict=False, commit=None):
                         excluded[status] += 1
                     samples.writerow([L,e,m,r,ts[k],arr[i,k],status,name])
             avg, first, second, sem = acc.finish()
+            resampled = resample_columns([states[L,e,m,r] for r in rs], len(ts), n_boot)
             for k,t in enumerate(ts):
                 summary.writerow([L,e,m,t,len(rs),acc.n[k],len(rs)-acc.n[k],first[k],
-                                  second[k],first[k]-second[k],sem[k]])
+                                  second[k],first[k]-second[k],sem[k],*(resampled[c][k] for c in RESAMPLE)])
             np.savez_compressed(out/"states"/f"L{L}_eta{e!r}_{m}.npz",
                 L=L,eta=e,method=m,pair=configs[L]["pair"],times=ts,
                 r=rs,qfi_AB=arr,n_valid=acc.n,mean_rho_AB=avg,mean_qfi=first,
                 qfi_of_mean_rho=second,mean_qfi_sem=sem,gap=first-second,
-                generator=G,qfi_tol=QFI_TOL,convention=CONVENTION)
+                generator=G,qfi_tol=QFI_TOL,convention=CONVENTION,**resampled)
             stats[L,e,m] = (first,second)
     paired_ed(out,states,times,groups)
     if initial:
@@ -239,7 +242,9 @@ def analyze_runs(inputs, run, out, *, strict=False, commit=None):
                 generator="(Z_A+Z_B)/2",qfi_tol=QFI_TOL,convention=CONVENTION,
                 input_count=len(sources),excluded=dict(excluded),configs=configs,
                 settings={f"L{L}_{kind}":cfg for (L,kind),cfg in setups.items()},
-                time_match_tol=TIME_TOL,missing_from_handover=missing,extra_vs_handover=extra)
+                time_match_tol=TIME_TOL,missing_from_handover=missing,extra_vs_handover=extra,
+                bootstrap=dict(resamples=n_boot,seed=BOOTSTRAP_SEED,interval="2.5-97.5 percentile of naive F_B"),
+                jackknife="leave-one-out bias correction of F_B")
     (out/"analysis.json").write_text(json.dumps(meta,indent=2,allow_nan=False),encoding="utf-8")
     print(f"{run}: {len(sources)} files, {len(groups)} groups, excluded {dict(excluded)}")
     print(f"vs handover: {len(missing)} missing, {len(extra)} extra. Output: {out}")
@@ -254,6 +259,7 @@ def main():
     group.add_argument("--run1-ref",help="local Git ref containing out/run1 e.g. results/run1")
     p.add_argument("--out",type=Path,required=True,help="new directory")
     p.add_argument("--strict",action="store_true",help="require all handover (L, engine, eta, r) IDs")
+    p.add_argument("--bootstrap",type=int,default=BOOTSTRAP_DEFAULT,help="bootstrap resamples for F_B (0: skip)")
     a = p.parse_args()
     run = "run2" if a.run2 else "run1"
     commit = None
@@ -269,7 +275,7 @@ def main():
         inputs = from_disk(root,run)
     if a.out.exists():
         p.error("output already exists, choose a new directory")
-    analyze_runs(inputs,run,a.out,strict=a.strict,commit=commit)
+    analyze_runs(inputs,run,a.out,strict=a.strict,commit=commit,n_boot=a.bootstrap)
 
 
 if __name__=="__main__":
