@@ -77,10 +77,23 @@ def corridor_rdm(bp, lat, anchor, target, sites):
     for site in sites:
         tag = bp.tn.site_tag(lat.coords(site))
         tids.update(bp.tn.tag_map[tag])
-    return _contract_with_fallback(lambda opt: bp.partial_trace(
-        [lat.coords(anchor), lat.coords(target)], tids_region=tids,
-        normalized=True, get="matrix", optimize=opt,
-    ))
+    where = [lat.coords(anchor), lat.coords(target)]
+    try:
+        return _contract_with_fallback(lambda opt: bp.partial_trace(
+            where, tids_region=tids, normalized=True, get="matrix", optimize=opt,
+        ))
+    except UnicodeEncodeError:
+        # Long corridors at t = 0 (L = 16: up to 17 sites, most bonds of dimension 1) exceed einsum's 52 symbols on
+        # every path. Contract the same BP cluster after dropping the dimension-1 bonds (same value; only used when
+        # the direct contraction fails, so results that worked before are unchanged).
+        tn = bp.partial_trace(where, tids_region=tids, get="tn")
+        bra_id = "b" + bp.tn.site_ind_id[1:]
+        kix = [bp.tn.site_ind(coo) for coo in where]
+        bix = [bra_id.format(*coo) if bra_id.count("{}") > 1 else bra_id.format(coo) for coo in where]
+        tn.squeeze_()
+        t = _contract_with_fallback(lambda opt: tn.contract(output_inds=(*kix, *bix), optimize=opt))
+        t /= t.trace(kix, bix)
+        return t.to_dense(kix, bix)
 
 
 def corridor_loop_regions(bp, lat, sites, cutoff):
